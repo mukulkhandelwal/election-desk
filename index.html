@@ -1,0 +1,409 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123649"><meta name="apple-mobile-web-app-capable" content="yes"><title>Election desk · India</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#193546;font:16px/1.52 system-ui}main,header>section{max-width:1080px;margin:auto;padding:22px}header{background:#123649;color:white;border-top:5px solid #eea553}h1{font:38px Georgia;margin:8px 0}small,label{font-size:13px}label{display:block;flex:1}input,select,button{background:white;border:1px solid #bdcacb;border-radius:6px;padding:10px;color:#143b47;font:inherit;max-width:100%}input,select{width:100%}input{padding:15px;font-size:17px}button{cursor:pointer}button:hover{background:#fff1d9}nav{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0}select{display:block;margin-top:5px}a{color:#00665d;text-decoration-thickness:1px;text-underline-offset:3px}article,details{background:white;padding:16px 20px;margin:10px 0;border:1px solid #dbe1dc;border-radius:8px}summary{cursor:pointer;font-weight:600}article small{display:block;color:#536573;margin:5px 0}article b{font-size:18px}mark{background:#ffe6ac}p{margin:8px 0}#chap{columns:2}#chap a{display:block;padding:4px}#stats{color:#ffd399}h2{font-size:19px} @media(max-width:670px){label{flex:1 0 45%}#chap{columns:1}main{padding:12px}}
+#run{background:#ffc46b;font-weight:700}#answers article{border-left:4px solid #007c70}#answers article>a:first-child{font-weight:650}#answers article p{line-height:1.65}#answers button{font-size:14px}#quick button{font-size:14px}#query{min-width:0}.direct{background:#eefaf6;border:1px solid #70aca2!important}.direct p{font-size:18px;line-height:1.6}.direct h2{font-size:24px;margin:6px 0}.direct small{font-size:14px}.direct b{font-size:16px}summary{font-size:16px}label{font-size:14px} #query{min-width:0}.proof{background:white;border-left:4px solid #cc8414;margin:16px 0;padding:16px}.proof mark{background:#ffe188;color:#16293a;font-weight:650;padding:2px 0}.proof button{display:block;margin-top:12px;font-size:14px}.proof span{color:#52616a}.proof p{overflow-wrap:anywhere}[hidden]{display:none!important}#categories{scroll-margin-top:8px;gap:6px}#categories button,#tools button{padding:8px 10px;font-size:14px}#categories button[aria-pressed=true],#answers .proof button{background:#00665d;color:white}#shelf{display:grid;grid-template-columns:31% minmax(0,1fr);background:white;border:1px solid #c8d7d4;border-radius:10px;overflow:hidden;margin-bottom:18px}#files,#pageText{position:relative;overflow:auto;overscroll-behavior:contain}#files{max-height:62vh;background:#f7faf9;border-right:1px solid #cededc}#files button{border:0;border-bottom:1px solid #dce5e3;text-align:left;width:100%;border-radius:0;padding:14px;font-weight:550}#files button[aria-pressed=true]{background:#d8efea;box-shadow:inset 4px 0 #007569}#files small{display:block;margin-top:6px;color:#465d68;font-weight:400}#view{padding:16px;min-width:0;scroll-margin:8px}#heading{font-size:18px}#tools,#original{gap:6px;align-items:center;margin:6px 0 10px}#tools input{width:68px;padding:8px}#tools select{width:auto;max-width:190px;font-size:14px;padding:9px}#pageText{height:40vh;border-top:1px solid #dce5e3;padding:12px 8px 18px 0;line-height:1.8;overflow-wrap:anywhere}#status{font-size:14px;color:#44616f}button:disabled{opacity:.5;cursor:default}#backDocs{display:none}@media(max-width:720px){#shelf{display:block}#files{max-height:23vh}#backDocs{display:inline-block}#pageText{height:46vh}#view{padding:12px}#categories button{font-size:14px}} #paper{height:66vh;overflow:auto;background:#dce4e7;position:relative;overscroll-behavior:contain;padding:4px}#paper .sheet{background:white;position:relative;margin:auto;box-shadow:0 1px 6px #203f4f33}#paper span{position:absolute;background:#ffda30c9;mix-blend-mode:multiply;pointer-events:none}#viewmode button,#pdfTools button{padding:6px 10px;font-size:14px}#viewmode button[aria-pressed=true]{background:#00665d;color:white}#viewmode{margin:5px 0}#pdfTools{margin:7px 0}#files{max-height:84vh}#shelf.wide{grid-template-columns:minmax(0,1fr)}#shelf.wide #files{display:none}.wide #paper{height:78vh}#view{padding:12px}#viewmode #wide{margin-left:auto}@media(max-width:720px){#files{max-height:20vh}#paper{height:60vh}} #original .save{background:#00695f;color:white;padding:9px 14px;border-radius:8px;text-decoration:none;font-weight:650}
+@media(max-width:720px){main,header>section{padding:12px}select,input{font-size:16px}#view{padding:8px}#paper{height:65svh}#original a,summary,article,#heading{overflow-wrap:anywhere}button,select{min-height:42px}#tools,#original{flex-wrap:wrap}#matches{max-width:100%}}</style>
+<header><section><small>INDIA &nbsp; / &nbsp; ELECTION REFERENCE LIBRARY</small><h1>Election desk</h1><div id="stats">Loading the search index…</div>
+<p style="display:flex;gap:8px"><input maxlength="160" id="query" type=search aria-label="Search" placeholder='Ask a question or enter a keyword'><button id=run>Search</button></p>
+<nav><label>Mode<select id="mode"><option>Ask a question</option><option>Exact search</option></select></label><label>Role<select id="role"><option value="">All roles</option><option>RO</option><option>DEO</option><option>ERO</option></select></label><label>Subject<select id="topic"><option value="">All subjects</option></select></label><label>Material<select id="kind"><option value="">All materials</option></select></label><label>Within<select id="book"><option value="">All documents</option></select></label><button id="reset">Reset</button></nav>
+<small>Ask in English. Extractive AI selects answer passages across 113 PDFs within your filters. Exact search requires all terms. Quote a phrase to keep the words together.</small></section></header>
+<main><nav id="quick"></nav><div id="status" aria-live="polite"></div><nav id="categories" aria-label="Document categories"></nav><section id="answers"></section>
+<section id="shelf"><div id="files" aria-label="Matching PDFs"></div>
+<div id="view"><b id="heading"></b><nav id="original"></nav>
+<nav id="tools"><select aria-label="Jump to matching page" id="matches"></select><button id="previous">Previous</button><input aria-label="PDF page number" id="number" type="number" min="1"><span id="outof"></span><button id="next">Next</button><button id="backDocs">Categories</button></nav>
+<small id="libraryInfo">113 PDFs included · Open any document directly</small><nav id="viewmode"><button id="pdfTab">Original PDF</button><button id="textTab">Text</button><button id="wide">Widen</button></nav><div id="pdfTools"><button id="smaller" aria-label="Zoom out">−</button><button id="fit">Fit width</button><button id="larger" aria-label="Zoom in">+</button> <small id="pdfState" role="status"></small></div><div id="paper" tabindex="0" aria-label="Original PDF page"></div><div id="pageText" tabindex="0"></div></div></section><p id="empty" hidden>No matching PDFs. Try fewer words or reset your filters.</p><details><summary>Browse 12 answer topics</summary><nav id="examples"></nav></details><details><summary>Desk references · direct page links</summary><nav id="desk"></nav></details><details><summary>RO handbook · 20 chapter links</summary><div id="chap"></div></details>
+<details><summary>Reading guide · scope and search quality</summary>
+<p>Start with 01–03 for RO duties, 41 for district responsibilities and 43 for the final 72 hours. For nominations compare 45 and 46 with 51 and 113. For electoral rolls start with 111 and 52, then review 56–61. Read 59 with later clarifications 58 and 57.</p>
+<p>For postal voting compare 47, 20 and 21. For counting see chapter 15 and check later directions. Press notes and agent handbooks provide context. For spending, 15 is newer than 108–110.</p>
+<p>Role and topic labels are suggested starting points. Check dates, amendments and jurisdiction in the source. This collection does not establish which directions remain in force. PDF page counts include covers. Scans, tables, Hindi text and unusual fonts can yield incomplete matches. Verify OCR hits visually.</p><p id="quality"></p></details>
+</main>
+<script>
+async function unzip(r){
+ if(!r.ok)throw Error('File unavailable');
+ return new Response(r.body.pipeThrough(new DecompressionStream('gzip')))
+}
+async function boot(){
+const [D,R]=await (await unzip(await fetch('./index.dat'))).json(),local=false;
+document.getElementById('stats').textContent='Preparing search…';
+const $=x=>document.getElementById(x),el=(tag,txt)=>{let a=document.createElement(tag);a.textContent=txt;return a},docs=Object.values(D);
+const norm=s=>s.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu,' ').trim();
+const terms=s=>s.replace(/\brpa\b/ig,'representation people').replace(/\bmcc\b/ig,'model code conduct').replace(/\bform[- ]?(\d+)/ig,'form $1').match(/"[^"]+"|\S+/g)?.map(norm).filter(Boolean)||[];
+function link(i,p,text,web=false){let d=D[i],a=el('a',text);a.href='./pdf/'+i+'.pdf'+'#page='+p;a.target='_blank';return a}
+$('stats').textContent='113 PDFs   ·   9,314 pages   ·   '+(local?'Local PDF links':'PDFs available directly');
+$('quality').textContent=docs.reduce((s,d)=>s+d.ocr,0)+' pages supplemented with OCR. '+docs.reduce((s,d)=>s+d.thin,0)+' pages have fewer than 35 characters, including blank pages. Search covers the extracted text only.';
+for(let k of ['topic','kind'])for(let v of [...new Set(docs.map(d=>d[k]))].sort())$(k).add(new Option(v,v));
+for(let i in D)$('book').add(new Option(i+' · '+D[i].title,i));
+for(let [i,p,t] of [[2,1,'RO checklist'],[41,5,'DEO contents'],[43,5,'Last 72 hours'],[111,4,'RPA 1950'],[51,1,'RPA 1951'],[52,1,'Elector rules 1960'],[113,108,'Conduct rules 1961'],[50,2,'Symbols amendment']])$('desk').append(link(i,p,t));
+let chapters='Introduction|Polling stations|Polling personnel|Materials|Nomination|Scrutiny|Withdrawal|Symbols|Uncontested election|Poll arrangements|Postal and EVM ballots|Commissioning|The poll|Simultaneous elections|Counting|Results|Deposits|Expenditure|Miscellaneous|Annexures'.split('|');
+[1,8,22,39,41,67,74,77,81,82,96,128,141,189,196,225,228,230,254,261].forEach((p,j)=>$('chap').append(link(1,p+16,(j+1)+'. '+chapters[j]+' · p. '+(p+16))));
+let hits=[],pos=0,keys=[],timer;const pieces={"1": 1, "2": 1, "3": 1, "4": 3, "5": 1, "6": 1, "7": 1, "8": 1, "9": 1, "10": 1, "11": 1, "12": 1, "13": 1, "14": 1, "15": 1, "16": 1, "17": 4, "18": 1, "19": 1, "20": 1, "21": 1, "22": 1, "23": 1, "24": 1, "25": 1, "26": 1, "27": 1, "28": 1, "29": 1, "30": 2, "31": 1, "32": 1, "33": 1, "34": 1, "35": 1, "36": 1, "37": 1, "38": 1, "39": 3, "40": 1, "41": 1, "42": 1, "43": 1, "44": 1, "45": 1, "46": 1, "47": 1, "48": 1, "49": 1, "50": 1, "51": 1, "52": 1, "53": 1, "54": 1, "55": 1, "56": 1, "57": 1, "58": 1, "59": 1, "60": 1, "61": 1, "62": 1, "63": 1, "64": 1, "65": 1, "66": 1, "67": 1, "68": 1, "69": 2, "70": 2, "71": 1, "72": 1, "73": 1, "74": 1, "75": 1, "76": 1, "77": 1, "78": 1, "79": 1, "80": 1, "81": 1, "82": 1, "83": 1, "84": 1, "85": 1, "86": 1, "87": 1, "88": 1, "89": 1, "90": 1, "91": 1, "92": 1, "93": 1, "94": 1, "95": 1, "96": 1, "97": 1, "98": 1, "99": 1, "100": 1, "101": 1, "102": 1, "103": 1, "104": 1, "105": 1, "106": 1, "107": 1, "108": 1, "109": 1, "110": 1, "111": 1, "112": 1, "113": 1};
+let pdfMode=true,viewerSeq=0,loadedID,loaded,zoom=1,anchors=[],engine,scans;
+const cleanPDF=s=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}\p{M}]/gu,'');
+function ranges(items,targets,quote){
+ let str='',spans=[];
+ for(let item of items){let t=cleanPDF(item.str);if(!t)continue;spans.push([str.length,str.length+t.length,item]);str+=t}
+ let found=[],needle=cleanPDF(quote),base=needle?str.indexOf(needle):-1;
+ function add(q,start=0,limit=str.length,all=false){
+  let t=cleanPDF(q);if(!t)return;
+  let j=str.indexOf(t,start);
+  while(j>=0&&j+t.length<=limit&&found.length<150){found.push([j,j+t.length]);if(!all)return;j=str.indexOf(t,j+t.length)}
+ }
+ for(let q of targets){if(base>=0)add(q,base,base+needle.length);else if(needle){if(str.indexOf(cleanPDF(q))===str.lastIndexOf(cleanPDF(q)))add(q)}else add(q,0,str.length,true)}
+ if(!found.length&&base>=0)add(needle);
+ let rects=[];
+ for(let [a,b,item] of spans)for(let [lo,hi] of found)if(a<hi&&b>lo)rects.push([item,Math.max(0,lo-a),Math.min(b-a,hi-a),b-a]);
+ return rects
+}
+async function engineLoad(){
+ await import('./pdf.worker.min.js');let lib=await import('./pdf.min.js');lib.GlobalWorkerOptions.workerSrc=new URL('./pdf.worker.min.js',location.href).href;return lib
+}
+function downloadPDF(i){
+ let a=el('a','Download PDF');a.href='./pdf/'+i+'.pdf';a.download=D[i].path.split('/').pop();a.className='save';return a
+}
+async function loadDoc(i,lib){
+ return lib.getDocument({url:'./pdf/'+i+'.pdf',rangeChunkSize:262144,disableStream:true,disableAutoFetch:true,standardFontDataUrl:new URL('./standard_fonts/',location.href).href,cMapUrl:new URL('./cmaps/',location.href).href,cMapPacked:true,wasmUrl:new URL('./wasm/',location.href).href,isEvalSupported:false}).promise
+}
+function switchMode(on){
+ pdfMode=on;$('paper').hidden=!on;$('pdfTools').hidden=!on;$('pageText').hidden=on;
+ $('pdfTab').setAttribute('aria-pressed',String(on));$('textTab').setAttribute('aria-pressed',String(!on));
+ if(on)paintPDF();else {viewerSeq++;let m=$('pageText').querySelector('mark');if(m)$('pageText').scrollTop=Math.max(0,m.offsetTop-55)}
+}
+async function paintPDF(){
+ const seq=++viewerSeq,i=current,n=pg,wrap=$('paper'),state=$('pdfState'),q=pages.get(i+'-'+n)?.[2].includes(focusQuote)?focusQuote:'',targets=q?(anchors.length?anchors:[q]):keys.filter(x=>x.length>1&&!ignore.has(x));
+ if(!pdfMode||!i||$('shelf').hidden)return;
+ wrap.replaceChildren();state.textContent='Loading PDF page '+n+'…';
+ try{
+ let lib=await(engine??=engineLoad());if(seq!==viewerSeq)return;
+ if(loadedID!==i){loaded?.then(d=>d.destroy()).catch(()=>{});loadedID=i;loaded=loadDoc(i,lib)}
+ let doc=await loaded;if(seq!==viewerSeq)return;
+ let page=await doc.getPage(n);if(seq!==viewerSeq)return;
+ let base=page.getViewport({scale:1}),scale=Math.max(280,wrap.clientWidth-20)/base.width*zoom,v=page.getViewport({scale}),ratio=Math.min(2,Math.max(1,devicePixelRatio),Math.sqrt((innerWidth<750?3500000:12000000)/(v.width*v.height)));
+ let sheet=el('div',''),canvas=el('canvas',''),ctx=canvas.getContext('2d');
+ sheet.className='sheet';sheet.style.width=v.width+'px';sheet.style.height=v.height+'px';canvas.width=Math.ceil(v.width*ratio);canvas.height=Math.ceil(v.height*ratio);canvas.style.width='100%';canvas.style.height='100%';sheet.append(canvas);
+ let [,tc]=await Promise.all([page.render({canvasContext:ctx,viewport:v,transform:[ratio,0,0,ratio,0,0]}).promise,page.getTextContent()]);
+ if(seq!==viewerSeq)return;
+ let rects=ranges(tc.items.filter(t=>t.str),targets,q),ocr=false;
+ if(targets.length&&!rects.length){
+ let table=await(scans??=fetch('./ocr.dat').then(unzip).then(r=>r.json()));let lines=table[i+'-'+n]||[];rects=ranges(lines,targets,q);ocr=!!rects.length
+ }
+ if(seq!==viewerSeq)return;
+ let top=Infinity,left=Infinity;
+ for(let [it,a,b,len] of rects){
+ let x,y,w,h;
+ if(ocr){let [l,t,width,height]=it.box;x=l*v.width;y=t*v.height;w=width*v.width;h=height*v.height}
+ else{
+ let tr=lib.Util.transform(v.transform,it.transform),st=tc.styles[it.fontName]||{};
+ h=Math.hypot(tr[2],tr[3]);w=it.width*v.scale;x=tr[4];y=tr[5]-h*(st.ascent||.84);
+ if(Math.abs(tr[1])>0.01)continue
+ }
+ if(!w||!h)continue;
+ let raw=Array.from(it.str),count=0,L=0,H=raw.length;
+ for(let k=0;k<raw.length;k++){let step=cleanPDF(raw[k]).length;if(step&&count<=a)L=k;count+=step;if(count>=b){H=k+1;break}}
+ ctx.font='100px '+(ocr?'sans-serif':tc.styles[it.fontName]?.fontFamily||'serif');
+ let width=ctx.measureText(it.str).width||1,from=a===0?0:ctx.measureText(raw.slice(0,L).join('')).width/width,to=b===len?1:ctx.measureText(raw.slice(0,H).join('')).width/width;
+ let hi=el('span','');Object.assign(hi.style,{left:x+w*from+'px',top:y+'px',width:Math.max(1,w*(to-from))+'px',height:h*1.07+'px'});sheet.append(hi);if(y<top){top=y;left=x+w*from}
+ }
+ wrap.replaceChildren(sheet);wrap.scrollTop=isFinite(top)?Math.max(0,top-wrap.clientHeight*.27):0;wrap.scrollLeft=isFinite(left)?Math.max(0,left-50):0;
+ state.textContent='PDF '+n+' / '+doc.numPages+(isFinite(top)?ocr?' · Approximate OCR highlight':q?' · Passage highlighted':' · Search terms highlighted':targets.length?' · No reliable match on this page':'');
+ }catch(e){if(seq!==viewerSeq)return;loadedID=null;state.textContent='PDF unavailable · '+String(e.message||e).slice(0,180);wrap.replaceChildren(el('p','Could not load this page. Retry or read the indexed text.'),action('Read text',()=>switchMode(false)),action('Retry',()=>{engine=null;scans=null;paintPDF()}))}
+}
+$('pdfTab').onclick=()=>switchMode(true);$('textTab').onclick=()=>switchMode(false);
+for(let [id,k] of [['smaller',-.25],['larger',.25],['fit',0]])$(id).onclick=()=>{zoom=k?Math.max(.5,Math.min(3,zoom+k)):1;$('fit').textContent=zoom===1?'Fit width':Math.round(zoom*100)+'% · Fit';paintPDF()};
+$('wide').onclick=()=>{$('shelf').classList.toggle('wide');$('wide').textContent=$('shelf').classList.contains('wide')?'Show list':'Widen';paintPDF()};
+let sizeTimer,lastWidth=innerWidth;window.addEventListener('resize',()=>{if(innerWidth===lastWidth)return;lastWidth=innerWidth;clearTimeout(sizeTimer);sizeTimer=setTimeout(paintPDF,260)});
+
+const pages=new Map(R.map(r=>[r[0]+'-'+r[1],r]));
+let library=new Map, ranked=[], tab='',current=0,pg=1,focusQuote='',hasAnswer=false,historyPages=new Map;
+function bucket(i){
+ if([51,52,111,112,113,33,25,50].includes(i))return 'Acts & rules';
+ return ({'Guide or reference':'Manuals & guides','Earlier reference':'Archives','Announcement':'Press notes','Revision schedule':'Roll schedules'})[D[i].kind]||'Circulars & orders'
+}
+function action(label,fn,on=false){let b=el('button',label);b.onclick=fn;b.setAttribute('aria-pressed',String(on));return b}
+function buildLibrary(){
+ library=new Map;historyPages.clear();focusQuote='';
+ function add(i,p){if(!library.has(i))library.set(i,new Set);if(p)library.get(i).add(p)}
+ for(let [i,p] of hits)add(i,p);
+ for(let {i,p} of ranked)add(i,p);
+ hasAnswer=!!$('answers').childElementCount&&!!ranked.length||!!$('answers').querySelector('.direct');
+ tab=hasAnswer?'Answer':'All PDFs';current=0;
+ $('status').textContent=library.size+' of 113 PDFs'+(keys.length?' · '+hits.filter(r=>r[1]).length+' exact page matches'+(ranked.length?' · Includes related passages':''):'');
+ displayTabs()
+}
+function displayTabs(){
+ let nav=$('categories');nav.replaceChildren();
+ let list=[...library.keys()];
+ for(let label of [...(hasAnswer?['Answer']:[]),'All PDFs','Acts & rules','Manuals & guides','Circulars & orders','Roll schedules','Press notes','Archives']){
+ let n=label==='All PDFs'?list.length:list.filter(i=>bucket(i)===label).length;
+ if(!n&&label!=='Answer'&&label!=='All PDFs')continue;
+ nav.append(action(label+(label==='Answer'?'':' · '+n),()=>{tab=label;focusQuote='';displayTabs()},tab===label))
+ }
+ $('answers').hidden=tab!=='Answer';$('shelf').hidden=tab==='Answer';
+ if(tab==='Answer'){viewerSeq++;$('empty').hidden=true;return;}
+ let subset=list.filter(i=>tab==='All PDFs'||bucket(i)===tab);
+ $('empty').hidden=!!subset.length;$('view').hidden=!subset.length;$('files').replaceChildren();
+ if(!subset.length)return;
+ if(!subset.includes(current))current=subset[0];
+ for(let i of subset){
+ let f=action(D[i].title,()=>{anchors=[];current=i;focusQuote='';choose(i);if(matchMedia('(max-width:720px)').matches)$('view').scrollIntoView({block:'start'})},i===current);
+ f.id='doc'+i;let n=library.get(i).size;
+ f.append(el('small',D[i].n+' pages'+(keys.length?(n?' · '+n+' matched':' · Title match'):'')+' · '+D[i].topic));$('files').append(f)
+ }
+ choose(current)
+}
+function choose(i){
+ for(let b of $('files').children)b.setAttribute('aria-pressed',String(b.id==='doc'+i));
+ let b=$('doc'+i);if(b){let y=b.offsetTop;if(y<$('files').scrollTop||y+b.offsetHeight>$('files').scrollTop+$('files').clientHeight)$('files').scrollTop=y}
+ let matched=[...library.get(i)].sort((a,b)=>a-b);
+ $('matches').replaceChildren(new Option(matched.length?'Matched pages ('+matched.length+')':'All pages',''));
+ for(let n of matched)$('matches').add(new Option('PDF page '+n,n));
+ $('matches').disabled=!matched.length;
+ showPage(historyPages.get(i)||matched[0]||1)
+}
+function readMore(i,p,quote,fragments=[]){anchors=fragments;pdfMode=true;
+ if(!library.has(i))library.set(i,new Set);
+ library.get(i).add(p);current=i;historyPages.set(i,p);focusQuote=quote;tab='All PDFs';displayTabs();$(matchMedia('(max-width:720px)').matches?'view':'categories').scrollIntoView({block:'start'})
+}
+function showPage(n){
+ let d=D[current];pg=Math.max(1,Math.min(d.n,Number(n)||1));historyPages.set(current,pg);
+ let [,,body,ocr]=pages.get(current+'-'+pg);
+ $('heading').textContent=d.title;$('number').value=pg;$('number').max=d.n;$('outof').textContent='of '+d.n;
+ $('previous').disabled=pg===1;$('next').disabled=pg===d.n;$('matches').value=library.get(current).has(pg)?pg:'';
+ $('original').replaceChildren(downloadPDF(current),link(current,pg,'Open in new tab · p. '+pg,true),el('small',([17, 39, 54, 71, 73, 98, 100, 109].includes(current)?'':'')+(ocr?'OCR · Verify against the original':'Indexed text')));
+ switchMode(pdfMode);let out=$('pageText');out.replaceChildren();out.scrollTop=0;
+ if(!body.trim()){out.textContent='This page has no readable text. Select Original PDF to view the scan or illustration.';return}
+ let at=focusQuote?body.indexOf(focusQuote):-1;
+ if(at>=0)out.append(body.slice(0,at),el('mark',focusQuote),body.slice(at+focusQuote.length));
+ else if(keys.length){
+ let re=new RegExp('(?<![\\p{L}\\p{N}])('+keys.filter(Boolean).sort((a,b)=>b.length-a.length).map(k=>k.split(' ').join('[^\\p{L}\\p{N}]+')).join('|')+')(?![\\p{L}\\p{N}])','igu');
+ body.split(re).forEach((v,j)=>out.append(j%2?el('mark',v):v))
+ }else out.textContent=body;
+ let first=out.querySelector('mark');if(first)out.scrollTop=Math.max(0,first.offsetTop-65)
+}
+$('matches').onchange=e=>{if(e.target.value)showPage(+e.target.value)};
+$('number').onchange=e=>showPage(Math.round(+e.target.value));$('number').onkeydown=e=>{if(e.key==='Enter')e.target.blur()};
+$('previous').onclick=()=>showPage(pg-1);$('next').onclick=()=>showPage(pg+1);
+$('backDocs').onclick=()=>$('categories').scrollIntoView({block:'start'});
+
+const texts=R.map(r=>norm(r[2])),match=t=>keys.every(k=>(' '+t+' ').includes(' '+k+' '));
+const ignore=new Set('who whom whose what how where when why which is are do did does for of and a an to the my me you must may can could should would have has be been by in on at with from this that it i we our during about there if give tell explain please need needs process procedure required requirements rules rule under as per many much any or will shall whether time limit allowed file filing submitted submit'.split(' '));
+const families=['ro returning','deo district','ero registration','nomination nominations nominate nominated','proposer proposers','reject rejected rejection rejecting','withdraw withdrawal withdrawn withdrawing','deposits deposit','documents document documentation','scrutiny scrutinise scrutinize','ballot ballots','vote votes voting','count counting counted','recount recounting','agents agent','affidavits affidavit','candidate candidates','papers paper','days day','deadline date dates','disqualification disqualified','expenses expenditure','challenged challenge','polling poll','station stations','voter voters elector electors','cancel cancellation cancelled','objection objections','sign signed signature','appoint appointment appointed','present attend attendance','forms form','officers officer','eligibility eligible qualifications qualified','return refund refunded','lose forfeiture forfeited','amount sum rupees rs'].map(x=>x.split(' '));
+let chunks;
+const cases=[
+['Proposers for a nomination',/proposer|propose a candidate|seconders?\b/,/withdraw|attend|scrutiny|sign.*(two|more)|disqual|reject|change/,'One elector from the constituency can propose a candidate sponsored by a recognised national party or a state party recognised in that state. Independent candidates, candidates of registered unrecognised parties and state-party candidates outside their state of recognition need ten electors from the constituency.','RPA 1951, section 33(1) · ECI nomination instructions, 27 February 2024, paragraph 10',[[45,5,'proposer'],[51,25,'proposer'],[1,58,'proposers']]],
+['Nomination paper limit',/how many nomination|maximum.*nomination|number of nomination papers|multiple nomination|more than (one|four) nomination/,/constituencies|proposer/,'A candidate may submit up to four nomination papers for the same constituency. The RO must not accept a fifth.','RPA 1951, section 33(6) · ECI nomination instructions, 27 February 2024, paragraph 11',[[51,26,'four nomination'],[45,5,'four nomination'],[1,62,'four nomination']]],
+['Filing a nomination',/nomination.*(time|hours|holiday|present|deliver)|when.*(file|submit|receive).*nomination|who.*(file|present|deliver).*nomination/,/withdraw|scrutiny|rejection|last date|how many/,'The candidate or proposer must deliver the paper in person at the place in the public notice, between 11 a.m. and 3 p.m. on a notified filing day. Public holidays are excluded. Check the election notice for the dates.','RPA 1951, section 33(1) · RO Handbook, chapter 5',[[51,25,'eleven'],[1,62,'public notice']]],
+['Number of constituencies',/how many (assembly |parliamentary )?(seats|constituencies)|two constituencies|more than two constituencies/,/bye election|council/,'At a Lok Sabha general election, a person may be nominated in up to two parliamentary constituencies. At a state Assembly general election, the limit is two Assembly constituencies in that state.','RPA 1951, section 33(7)(a)–(b)',[[51,26,'two parliamentary']]],
+['Security deposit amounts',/security deposit|nomination (fee|deposit)|deposit.*(assembly|lok sabha|parliament)|how much.*deposit/,/return|refund|forfeit|lost|lose|mode|payable to|receipt|deadline|when|where|how to/,'For Lok Sabha the deposit is ₹25,000, or ₹12,500 for an SC/ST candidate. For a state Assembly it is ₹10,000, or ₹5,000 for an SC/ST candidate. The reduced rate also applies in a general constituency.','RPA 1951, section 34(1) · RO Handbook, paragraph 5.21',[[51,27,'twenty-five thousand'],[1,73,'security deposit'],[45,6,'concession']]],
+['Who may attend scrutiny',/scrutin.*(attend|present|allow|admit)|who.*(attend|present|allow|admit).*scrutin/,/conduct|absent/,'Each candidate, their election agent, one proposer and one other person authorised in writing by that candidate may attend. The limit is one proposer per candidate even if ten signed.','RPA 1951, section 36(1) · RO Handbook, chapter 6',[[51,28,'may attend'],[1,83,'proposers']]],
+['Minor defects',/minor (mistake|error|defect)|substantial (defect|character)|technical defect/,/affidavit/,'The RO cannot reject a nomination paper solely for a defect that is not substantial. Whether a particular defect is substantial requires examining the facts.','RPA 1951, section 36(4)',[[51,29,'substantial character']]],
+['Withdrawal of candidature',/withdraw|form 5\b/,/deposit|complaint|objection|party symbol|withdraw.*(cash|money)|postal|agent appointment/,'Deliver the candidate’s signed Form 5 to the RO before 3 p.m. on the last withdrawal day. The candidate can deliver it personally. A proposer or election agent needs written authorisation to deliver it. A withdrawal notice cannot be cancelled.','RPA 1951, section 37(1)–(2) · RO Handbook, paragraph 7.1',[[51,29,'withdrawal of candidature'],[1,90,'form 5']]],
+['Candidate affidavit',/form 26\b|which (form|affidavit).*nomination|candidate affidavit/,/blank|missing|reject|deadline|late|incomplete|publish|correction|false/,'Form 26 is the candidate’s sworn affidavit accompanying the nomination. It covers criminal cases, assets, liabilities and educational qualifications.','Conduct of Elections Rules 1961, rule 4A · ECI affidavit instructions, 6 March 2024 · RO Handbook, paragraph 5.16',[[46,2,'rule 4a'],[1,67,'form 26']]],
+['Account of votes recorded',/form 17 ?c\b|account of votes recorded|rule 49 ?s\b/,/upload|public|part ii|part 2|discrepancy|mismatch/,'At the close of poll the presiding officer prepares Form 17C and puts it in a separate labelled cover. Each polling agent present at the close is entitled to an attested true copy against receipt.','Conduct of Elections Rules 1961, rule 49S',[[113,166,'49S. Account']]],
+['Requesting a recount',/recount|re count|rule 63\b/,/vvpat|reject|fee|appeal|postal|mandatory/,'After announcing the candidate totals from Form 20, the RO should pause for requests. A candidate or, in their absence, the election agent or a counting agent may request a recount. The RO should ask how much time is needed to apply in writing.','Conduct of Elections Rules 1961, rule 63 · RO Handbook, paragraph 15.19',[[1,236,'rule 63']]],
+['Who conducts scrutiny',/who.*conduct.*scrutin|aro.*scrutin|assistant returning officer.*scrutin/,/attend/,'The RO conducts scrutiny personally. Only if unavoidably prevented may the RO authorise an ARO by name in writing. The handbook also calls for immediate intimation to the DEO and CEO.','RO Handbook, paragraphs 5.4 and 6.1',[[1,83,'scrutiny'],[1,58,'unavoidably']]]
+];
+for(let q of ['How many proposers are required?','Maximum nomination papers','When can I file nomination?','How many constituencies can a candidate contest?','Security deposit for Assembly','Who can attend scrutiny?','Minor defect in nomination','When can a candidate withdraw nomination?','Form 26','Who gets Form 17C?','Recount procedure','Can an ARO conduct scrutiny?']){let b=el('button',q);b.onclick=()=>{$('mode').value='Ask a question';start(q)};$('examples').append(b)}
+function lookup(q,allowed){
+ let t=norm(q).replace(/form\s*(\d)/g,'form $1');
+ if(/panchayat|municipal|rajya sabha|legislative council|presidential|local body|latest amendment|court judgment/.test(t))return;
+ let byNumber=[/section 33 1.*proposer/,/section 33 6\b/,/section 33 1$/, /section 33 7\b/,/section 34 1\b/,/section 36 1\b/,/section 36 4\b/,/section 37\b/,/rule 4a\b/,/rule 49 ?s\b/,/rule 63\b/];
+ if(!/other act|rules of|section.*of.*(penal|constitution)/.test(t)){let j=byNumber.findIndex(re=>re.test(t));if(j>=0&&cases[j][5].some(([i])=>allowed.has(i)))return cases[j]}
+ let matches=cases.filter(([name,yes,no,a,b,refs])=>yes.test(t)&&!no.test(t)&&refs.some(([i])=>allowed.has(i)));
+ if(matches.length===1)return matches[0]
+}
+function point(i,p,part,from,to,focus){
+ let text=R.find(r=>r[0]===i&&r[1]===p)[2],a=text.indexOf(from),end=text.indexOf(to,a)+to.length;
+ if(a<0||end<a+from.length)throw Error(part+' '+from+' '+to);
+ return {i,p,part,text,a,end,focus}
+}
+function pinpoint(item,q){
+ let t=norm(q),assembly=/assembly|vidhan|mla/.test(t),ls=/lok sabha|parliament/.test(t),sc=/\b(sc|st|tribe|caste|concession)\b/.test(t);
+ switch(cases.indexOf(item)){
+ case 0:return /outside|another state|other state/.test(t)?point(45,5,'ECI · 10.2','10.2 If a State Party','as proposers.',/ten \(10\) electors/i):point(45,5,'ECI · 10.1.1–10.1.2','10.1.1 One','independent candidate.',/independent|unrecogn|un recogn/.test(t)?/Ten \(10\) electors/i:/recognised|recognized/.test(t)?/One elector/i:/One elector|Ten \(10\) electors/ig)
+ case 1:return point(51,26,'Section 33(6)','Provided that not more than four','same constituency.',/not more than four nomination papers/i)
+ case 2:return point(51,25,'Section 33(1)','each candidate shall, either','section 31',/who/.test(t)?/either in person or by his proposer/i:/between the hours.*?afternoon/i)
+ case 3:return point(51,26,'Section 33(7)(a)–(b)','a person shall not be nominated','two Assembly constituencies in that State;',assembly?/more than two Assembly constituencies in that State/:ls?/more than two Parliamentary constituencies/:/more than two (Parliamentary|Assembly) constituencies/g)
+ case 4:return point(51,27,'Section 34(1)'+(assembly?'(b)':ls?'(a)':''),assembly?'(b) in the case of an election from an Assembly':'(a) in the case of an election from a Parliamentary',ls&&!assembly?'twelve thousand five hundred rupees':'five thousand rupees]',sc?/twelve thousand five hundred rupees|five thousand rupees/g:/twenty-five thousand rupees|twelve thousand five hundred rupees|ten thousand rupees|five thousand rupees/g)
+ case 5:return point(51,28,'Section 36(1)','the candidates, their election agents','may attend',/the candidates.*?each candidate, but no other person/)
+ case 6:return point(51,29,'Section 36(4)','The returning officer shall not reject','substantial character.',/shall not reject.*?substantial character/)
+ case 7:return /section 37 2|cancel|revoke|rescind/.test(t)?point(51,29,'Section 37(2)','No person who has given','cancel the notice.',/shall be allowed to cancel the notice/):/who|deliver|agent|proposer/.test(t)?point(51,29,'Section 37(1)','Any candidate may withdraw','in writing by such candidate.',/either by such candidate.*?in writing by such candidate/):point(1,90,'RO Handbook · 7.1.1','Any candidate may withdraw','for such withdrawal.',/Form 5|before 3 o’clock.*?withdrawal/g)
+ case 8:return point(1,67,'RO Handbook · 5.16.1','Along with the nomination paper','educational qualifications.',/affidavit in Form 26|criminal cases.*?qualifications/g)
+ case 9:return /49 ?s 2|who gets|receive|agent|copy|copies|given|entitled/.test(t)?point(113,166,'Rule 49S(2)','(2) The presiding officer shall furnish to every polling agent','attest it as a true copy.',/every polling agent.*?Form 17C/):point(113,166,'Rule 49S(1)–(2)','49S. Account','attest it as a true copy.',/prepare an account.*?Form 17C|every polling agent.*?Form 17C/g)
+ case 10:return point(1,236,'RO Handbook · 15.19.2','15.19.2 When','application for recount in writing.',/who/.test(t)?/any candidate.*?counting agents/:/pause for a minute or two|application for recount in writing/g)
+ case 11:return point(1,83,'RO Handbook · 6.1.1','6.1.1 Scrutiny','can do the scrutiny.',/unable to do so owing to unavoidable circumstances.*?can do the scrutiny/)
+ }
+}
+function proof({i,p,part,text,a,end,focus}){
+ let box=el('section',''),line=el('p',''),quote=text.slice(a,end),toggle=el('button','Show surrounding text'),before=el('span',''),after=el('span','');
+ box.className='proof';box.append(el('b',part),line,link(i,p,D[i].title+' · PDF p. '+p,true),toggle);
+ let pos=0;line.append(before);
+ for(let m of quote.matchAll(new RegExp(focus.source,focus.flags.includes('g')?focus.flags:focus.flags+'g'))){line.append(quote.slice(pos,m.index),el('mark',m[0]));pos=m.index+m[0].length}
+ if(!pos)line.append(el('mark',quote));else line.append(quote.slice(pos));line.append(after);
+ toggle.textContent='Read more · View highlighted PDF';toggle.onclick=()=>readMore(i,p,quote,[...line.querySelectorAll('mark')].map(m=>m.textContent));
+ return box
+}
+
+function direct(q,allowed,area){
+ let item=lookup(q,allowed);if(!item)return;
+ let [title,,,body,law,refs]=item,card=el('article','');card.className='direct';
+ card.append(el('small','SOURCE-CHECKED SUMMARY  /  LOK SABHA & STATE ASSEMBLY'),el('h2',title),el('p',body),el('b',law),proof(pinpoint(item,q)));
+ for(let [i,p,needle] of refs){
+ let row=el('details',''),page=R.find(a=>a[0]===i&&a[1]===p),at=page[2].toLowerCase().indexOf(needle.toLowerCase());
+ row.append(el('summary',D[i].title+' · PDF p. '+p),(()=>{let x=el('p','');x.append('… '+page[2].slice(Math.max(0,at-170),at),el('mark',page[2].slice(at,at+needle.length)),page[2].slice(at+needle.length,at+840)+' …');return x})(),link(i,p,'Open official PDF',true));card.append(row)
+ }
+ card.append(el('small','Check later directions and the applicable election notice. Linked references include related documents outside your filters.'));area.append(card)
+}
+const weights=[0,0.105077,0.055594,1.501227,0.174414,0.356001,1.100515,1.010265,0.815109,-0.641137,0.493529,0.178771,-0.095702,0.330132,0.172174,0,-0.295664,-0.243736,0.407045,0.526724,0.570172,-0.139284,0.712934,1.3909];
+const equivalents=families.concat(['constituency constituencies','electoral electoral','submit submission lodge lodged lodging','charge maintains maintaining responsible','elector electors electoral voters voter','petition petitions','seal sealing sealed','riot riots','expense expenses expenditure spending','expense expenses expenditure spending','companion companion helper assistant assist accompany','blind blindness visually','disabled infirm disability','account accounts','mobile phone cellphone phones','campaigN campaigning canvass canvassing','elections election','distance metres meters radius','counting count counted','enrol register registered registration enrolment inclusion','appoint appointment appointed appoints','issue issued issues issuing','candidate candidates','presiding presiding','maintain maintains maintained maintaining','prepare prepares preparation prepared','seal sealed sealing','submit submitted submission lodge lodging file filing','fee fees cost amount deposit rupees','photo photograph photographs','book booklet','challenge challenged challenging','identity identification','minimum least','total number','entry entries','day days','return returns returning','annual yearly','person persons','record recordS recorded recording','voting vote votes voted','agent agents','declare declaration declaring','complaint complaints complains alleges alleged','exit exit','evm evms machine machines','deletion delete removal remove','oath affirmation','receipt receipts','register registers','proxy proxies','tendered tender','voter voters elector electors','document documents','poll polling polls','mark marked marking','hours hour','minutes minute','eligible eligibility','qualification qualifications','disqualify disqualified disqualification','interrupt interrupted adjourn adjournment adjourned','ballot ballots','certificate certificates','roll rolls','station stations','election elections','district deo','booth booths','challenger challenges challenge challenged','electoral electoral','vvpat vvPats','reasons grounds','parties party','result results','ink ink','responsible charge duty duties','limit ceiling maximum','counted counting count','seal seals','compulsory mandatory','allow permitted allowed permit'].map(v=>v.toLowerCase().split(' ')));
+const skip=new Set([...ignore,...'get gets does done use used purpose happen happens take taken taking provide please tell give explain procedure need needed process regarding applicable relevant information details about between before after while if every any also related has have authority law according case indian india election elections minimum maximum number amount present required rules rule section provisions provision prescribed eci when should would could where under who form old age minimum keeps keep far near state applicable documents person contain contains meant explain difference apply give provide under there us whether tell please specify prescribed mentioned particular someone'.split(' ')]);
+const lawDocs=[51,52,111,113];
+const replaceQuery=q=>norm(q.normalize('NFKC')).replace(/\b(form|rule|section|sec)\s*(\d+)\s*([a-z])\b/g,'$1 $2$3').replace(/\b(sec|section|rule|form)\s*(\d+[a-z]*)/g,(_,k,n)=>(k==='sec'?'section':k)+' '+n).replace(/\bmcc\b/g,'model code conduct').replace(/\brpa\b/g,'representation people').replace(/\betpbs\b/g,'electronically transmitted postal ballot');
+function querySpec(q){
+ let t=replaceQuery(q).replace(/two constituencies/g,'more than one constituency').replace(/voter registration/g,'electoral registration').replace(/who maintains/g,'who is in charge of').replace(/submit election expenditure accounts/g,'account of election expenses'),words=t.split(' '),required=[...t.matchAll(/\b(rule|section|form) (\d+[a-z]*)\b/g)].map(m=>[m[1],m[2]]),units=[...new Set(words.filter(w=>w.length>1&&!skip.has(w)&&!required.some(r=>r[1]===w)))];
+ let groups=units.map(w=>[...new Set([w,...equivalents.filter(a=>a.includes(w)).flat()])]);
+ return {q,t,required,units,groups,quantity:/how (many|much)|minimum|maximum|amount|fee|distance|how far|age limit/.test(t),time:/when|deadline|time limit|how long|days|within|how soon/.test(t),person:/\bwho(m)?\b|whose|which officer/.test(t),form:/which form|what form|form number/.test(t)}
+}
+let wordCache;
+function passageQA(question,allowed){
+ const spec=querySpec(question),{t,required,units,groups,quantity,time,person,form}=spec;
+ if(!groups.length&&!required.length)return [];
+ if(!wordCache)wordCache=R.map(([i,p,x])=>' '+replaceQuery(x)+' ');
+ let qs=groups.map(g=>g.map(w=>' '+w+' ')),freq=groups.map(()=>0),pool=[];
+ function hasRef(x,k,n){return x.includes(' '+k+' '+n+' ')||k!=='form'&&x.includes(' '+n+' ')}
+ for(let j=0;j<R.length;j++){
+ let [i,p,x]=R[j];if(!allowed.has(i)||x.length<18)continue;
+ let s=wordCache[j];
+ if(required.some(([k,n])=>!hasRef(s,k,n)))continue;
+ let matches=qs.map((g,k)=>{let yes=g.some(w=>s.includes(w));if(yes)freq[k]++;return yes});
+ if(matches.filter(Boolean).length>=Math.ceil(groups.length*.48))pool.push([j,matches])
+ }
+ let idf=freq.map(n=>Math.log(1+R.length/(n+1))),sum=idf.reduce((a,b)=>a+b,0)||1;
+ for(let a of pool)a[2]=a[1].reduce((v,b,k)=>v+(b?idf[k]:0),0)/sum;
+ for(let entry of pool){let j=entry[0],i=R[j][0];entry[3]=entry[2]+(lawDocs.includes(i)?.035:0)+([1,17,41].includes(i)?.02:0)}
+ pool.sort((a,b)=>b[3]-a[3]);
+ let res=[];
+ for(let [j,match,pageScore] of pool.slice(0,320)){
+  let [i,p,body,ocr]=R[j],title=D[i].title,kind=D[i].kind;
+  let lines=[],prev=0,offset=0;
+  for(let br of body.matchAll(/[.!?]\]?\s+(?=(?:\d{0,2}\[)?(?:\d{1,3}[A-Z]{0,2}\.\s|[A-Z“‘(]))/g)){
+   let e=br.index+br[0].trim().length;
+   if(/(?:^|[\s\[])\d{1,3}[A-Z]{0,2}\.$|\b(?:No|Mr|Smt|Dr|Ms|Sh|Rs|Art|vs|Sec|Para|[A-Z])\.$/.test(body.slice(Math.max(0,e-10),e)))continue;
+   if(e-prev<18)continue;
+   lines.push(body.slice(prev,e));prev=e
+  }
+  if(prev<body.length)lines.push(body.slice(prev));
+  for(let raw of lines){
+   let start=offset;offset+=raw.length;if(!raw.trim())continue;
+   for(let k=0;k<raw.length;k+=540){
+    let a=start+k;if(k){let space=body.indexOf(' ',a);if(space>=0&&space<a+50)a=space+1}
+    let b=Math.min(offset,a+790);if(b<offset)b=Math.max(a+690,body.lastIndexOf(' ',b));
+    let line=body.slice(a,b),x=' '+replaceQuery(line)+' ';
+    if(line.length<24||/…{2}|\.{5}/.test(line))continue;
+    let ref=required.every(([key,n])=>hasRef(x,key,n));
+    if(!ref)continue;
+    let coverage=0,exact=0,count=0,pairs=0,prev='';
+    for(let n=0;n<qs.length;n++){
+     let w=qs[n].find(term=>x.includes(term));
+     if(w){coverage+=idf[n]/sum;count++;if(w===qs[n][0])exact++;if(prev&&x.includes(prev.trimEnd()+w))pairs++}
+     prev=w;
+    }
+    let fraction=groups.length?count/groups.length:1;
+    if(groups.length&&!required.length&&(fraction<.60||coverage<.46))continue;
+    let formal=required.some(([key,n])=>x.includes(' '+key+' '+n+' ')||new RegExp('(?:^|\\s|\\[)'+n+'\\.\\s','i').test(line));
+    if(required.length&&!formal&&!lawDocs.includes(i))continue;
+    if(required.some(([key,n])=>key==='rule'&&i===51||key==='section'&&[52,113].includes(i)))continue;
+    let words=norm(line).split(' '),answerNum=/\b(\d+|one|two|three|four|five|six|seven|eight|nine|ten|fifteen|fifty|hundred|eighteen|thirty|rupees)\b/.test(x);
+    let features=[1,coverage,fraction,exact/(groups.length||1),pairs/Math.max(groups.length-1,1),pageScore,+lawDocs.includes(i),+([1,2,17,41,43].includes(i)),+(kind==='Instructions'),+(['Announcement','Earlier reference','Revision schedule'].includes(kind)),+(/\b(shall|must|may|should|will|entitled|permitted|cannot|only|means|provided that|in charge|responsible)\b/.test(x)),+(quantity&&answerNum),+(time&&/\b(before|within|after|minutes|days|hours|date|immediately|period)\b/.test(x)),+(person&&/\b(officer|candidate|agent|elector|commission|magistrate|collector|person)\b/.test(x)),+(form&&/ form \d/.test(x)),+formal,+(line.length>=65&&line.length<=550),+(/\b(chapter|appendix|contents|index|checklist)\b/.test(x)),+ocr,+(words.length<12),+(/\b(shall|must|may|should|will|can|is|are|has|entitled|responsible)\b/.test(x)&&fraction===1),+(line.includes('?')),+(required.length>0&&formal&&lawDocs.includes(i)),+(/\b(shall|may|must)\b/.test(x)&&lawDocs.includes(i))];
+    let score=features.reduce((v,f,n)=>v+f*(weights[n]||0),0)*.63+7*coverage+3*fraction+2*features[4]+features[10]+features[16]-features[17]*3-features[19]*2-features[21]*3+features[12]*2+features[14]*3+features[11]*1.5+features[15]*3;
+    if(/\b(appoint|appoints|appointed)\b/.test(t)&&/\b(shall appoint|appointed by|appoints)\b/.test(x))score+=7;
+    if(/\b(when|deadline|days|how long|time limit)\b/.test(t)&&/\b(within|later than|not less than)\b.{0,40}\b(hours?|days?|months?|minutes?)\b/.test(x))score+=6;
+    if(/\b(how many|age|old|minimum)\b/.test(t)&&/\b(at least|not less than|minimum|years of age)\b/.test(x))score+=6;
+    if(/\b(after|close)\b/.test(t)&&/\b(after|close)\b/.test(x))score+=2;
+    if(/\b(who|whom)\b/.test(t)&&/\b(in charge of|responsible for|shall permit)\b/.test(x))score+=3.5;
+    if(/\b(voter registration|register|registration|constituencies)\b/.test(norm(question))&&i===111)score+=5;
+    if(/\b(what is|which form|what form|which is)\b/.test(t)&&/\b(in form|form of|see rule)\b/.test(x)&&/\bform\b/.test(t))score+=2;
+    if(form&&/form [0-9]+[a-z]*\b/.test(x))score+=4;
+    if(lawDocs.includes(i)&&/\b(shall|may|means|entitled|not less|prohibited|no person|every)\b/.test(x))score+=2;
+    if(/\b(form|section|rule)\b/.test(t)&&required.length&&formal&&lawDocs.includes(i))score+=2;
+    if(/^[^a-zA-Z]{0,10}\d+[A-Z]*\.\s/.test(line)&&lawDocs.includes(i))score+=2;
+    if(required.some(([key,n])=>key!=='form'&&new RegExp('(?:^|\\s|\\[)'+n+'\\.\\s','i').test(line))&&lawDocs.includes(i))score+=4;
+    if(/how (much|many)|age|how far|distance/.test(t)&&/\b(one|two|three|four|five|six|ten|eighteen|hundred|fifty|rupees|thousand|metres|years|at least|not less)\b/.test(x))score+=2;
+    if(/form \d/.test(t)&&/see rule|form of|form no/.test(x))score+=1.6;
+    if(/(old|age|years)/.test(t)&&/years/.test(x))score+=2;
+    if(/when|deadline|days|how long/.test(t)&&/within|not later|before|after|hours|days/.test(x))score+=2;
+    if(/form/.test(t)&&/form \d/.test(x))score+=1;
+    if(/\b(aro|ro|deo|presiding officer)\b/.test(t)&&/\b(officer|ro|deo|aro)\b/.test(x))score+=1;
+    if(/\b(section|rule|form) [0-9]+[a-z]*\b/.test(t)&&required.some(([key,n])=>x.includes(' '+key+' '+n+' ')))score+=1;
+    if(kind==='Earlier reference')score-=2;
+    if(ocr)score-=.6;
+    let meaningful=t.split(' ').filter(w=>!['the','a','an','is','how','can','who','what','to','in','when','by','at','for','does','do','should','of'].includes(w));
+    for(let idx=1;idx<meaningful.length;idx++)if(x.includes(' '+meaningful[idx-1]+' '+meaningful[idx]+' '))score+=1.2;
+    if(required.some(([key,n])=>key!=='form'&&lawDocs.includes(i)&&new RegExp('(?:^|\\s|\\[)'+n+'\\.\\s','i').test(line)))score+=14;
+    if(required.some(([key,n])=>key==='form'&&x.includes(' form '+n+' see rule ')))score+=6;
+    if(/\bappoints?\b/.test(t)&&/shall appoint|is appointed by/.test(x))score+=9;
+    if(/\btime limit|how long|deadline/.test(t)&&/\bwithin\b.{0,30}\bdays\b/.test(x))score+=5;
+    if(/election petition/.test(t)&&/presented|presentation/.test(x))score+=4;
+    if(/\bforfeit/.test(t)&&/one sixth|valid votes/.test(x))score+=4;
+    if(/\bfee\b|how much/.test(t)&&/rupees/.test(x))score+=5;
+    if(/\bminimum age|how old/.test(t)&&/years/.test(x))score+=6;
+    if(/\b(distance|how far)\b/.test(t)&&/metres|meters/.test(x))score+=5;
+    if(/\b(rule|section)\b/.test(t)&&required.length&&!formal)continue;
+    if(/\bform\b/.test(t)&&required.length&&/\bdeclaration in form|\bform \d+[a-z]* see rule/.test(x))score+=3;
+    if(/\bhow|who|what|which|where|when|can|is|does\b/.test(t)&&groups.length===2&&count<2&&!required.length)score-=6;
+    if(/\bform\b/.test(t)&&/certificate of election/.test(t)&&/certificate of election/.test(x))score+=9;
+    if(/\b(whom|who|what|which|when|how)\b/.test(t)&&/\bsubmission|submit|lodge|file|filing\b/.test(norm(question))&&/\b(lodging|lodge|submit|presented|presentation|filing|file)\b/.test(x))score+=3;
+    if(/\bfiling|file\b/.test(norm(question))&&/presentation of|shall file/.test(x))score+=4;
+    if(/\bpoll\b/.test(t)&&/\bpoll\b/.test(x))score+=2;
+    if(/\bcompanion|accompany/.test(t)&&/companion/.test(x)&&/age/.test(x))score+=5;
+    if(/\b(forfeited|forfeit)\b/.test(t)&&/proportional representation/.test(x)&&!t.includes('proportional'))score-=3;
+    if(/form \d/.test(t)&&/\bpostal ballot/.test(x)&&!t.includes('postal')&&/\b(absentee|special|preventive|service)\b/.test(x))score-=1;
+    if(/^\s*(?:\d+\[)?\d+[A-Z]*\.\s/.test(line)&&lawDocs.includes(i))score+=1;
+    if(coverage<.48&&groups.length&&!required.length)continue;
+    
+    if(fraction===1&&groups.length>1)score+=6;
+    res.push({i,p,a,b,s:line,score,features,coverage,count,fraction,ocr,formal});
+    if(b>=offset)break
+   }
+  }
+ }
+ return res.sort((a,b)=>b.score-a.score)
+}
+function answer(q,allowed){
+ const area=$('answers');area.replaceChildren();
+ if(!q.trim()||$('mode').value==='Exact search')return;
+ direct(q,allowed,area);
+ ranked=passageQA(q,allowed);
+ const top=ranked[0],card=el('article','');card.className='direct';
+ if(!top){if(!area.childElementCount){card.append(el('b','No supported answer found. Try an election term, rule or form number.'));area.append(card)}return}
+ function cite({i,p,a,b,s,ocr}){
+ let m=s.match(/^\s*(?:\d+\[)?(\d+[A-Z]*)\.\s+[A-Z]/);
+ let label=m&&lawDocs.includes(i)?([51,111].includes(i)?'Section ':'Rule ')+m[1]:'Source passage';
+ return proof({i,p,part:label+(ocr?' · Check scanned text':'')+' · '+D[i].kind,text:pages.get(i+'-'+p)[2],a,end:b,focus:/[\s\S]+/})
+ }
+ let confident=top.fraction>=.8;
+ card.append(el('small','EXTRACTIVE AI  /  PDF WORDING'),el('h2',confident?'Answer from the source':'Partial match · Answer uncertain'),cite(top));
+ let used=new Set([top.i]);
+ for(let category of ['Law or rules','Instructions','Other guidance']){
+ let h=ranked.find(v=>!used.has(v.i)&&v.fraction>=.8&&v.score>=top.score-9&&(lawDocs.includes(v.i)?'Law or rules':D[v.i].kind==='Instructions'?'Instructions':'Other guidance')===category);
+ if(!h)continue;
+ used.add(h.i);let row=el('details','');row.append(el('summary',category+' · '+D[h.i].title+' · p. '+h.p),cite(h));card.append(row)
+ }
+ card.append(el('small','Verify the election type, amendments and later directions before relying on a passage.'));area.append(card)
+}
+function search(){
+keys=terms($('query').value);if(/^form[- ]?\d+[a-z]?$/i.test($('query').value.trim()))keys=[keys.join(' ')];hits=[];pos=0;ranked=[];
+let allowed=new Set;
+for(let [i,d] of Object.entries(D)){
+if(['kind','topic'].some(k=>$(k).value&&$(k).value!==d[k])||!d.roles.includes($('role').value)&&$('role').value||$('book').value&&$('book').value!=i)continue;
+allowed.add(+i);if(match(norm(i+' '+d.title)))hits.push([+i,0,'',0])}
+answer($('query').value,allowed);
+if(keys.length)R.forEach((r,j)=>{if(allowed.has(r[0])&&match(texts[j]))hits.push(r)});
+buildLibrary()}
+for(let id of ['mode','role','topic','kind','book'])$(id).onchange=search;
+$('query').oninput=()=>{clearTimeout(timer);timer=setTimeout(search,450)};
+function start(s){for(let id of ['role','topic','kind','book'])$(id).value='';$('query').value=s;search()}
+$('run').onclick=search;$('query').onkeydown=e=>{if(e.key==='Enter')search()};$('reset').onclick=()=>{$('mode').value='Ask a question';start('')};
+for(let s of ['Who can attend scrutiny of nominations?','How many proposers are required?', 'Form 26','Security deposit for Assembly','Form 17C','Recount procedure','Who appoints the presiding officer?', 'What is Rule 49MA?', 'How many votes must be cast during the mock poll?']){let a=el('button',s);a.onclick=()=>start(s);$('quick').append(a)}search()
+}
+boot().catch(()=>{document.getElementById('stats').textContent='Search could not load. Please refresh in a current browser.'})
+</script>
