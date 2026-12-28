@@ -2,12 +2,12 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#193546;font:16px/1.52 system-ui}main,header>section{max-width:1080px;margin:auto;padding:22px}header{background:#123649;color:white;border-top:5px solid #eea553}h1{font:38px Georgia;margin:8px 0}small,label{font-size:13px}label{display:block;flex:1}input,select,button{background:white;border:1px solid #bdcacb;border-radius:6px;padding:10px;color:#143b47;font:inherit;max-width:100%}input,select{width:100%}input{padding:15px;font-size:17px}button{cursor:pointer}button:hover{background:#fff1d9}nav{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0}select{display:block;margin-top:5px}a{color:#00665d;text-decoration-thickness:1px;text-underline-offset:3px}article,details{background:white;padding:16px 20px;margin:10px 0;border:1px solid #dbe1dc;border-radius:8px}summary{cursor:pointer;font-weight:600}article small{display:block;color:#536573;margin:5px 0}article b{font-size:18px}mark{background:#ffe6ac}p{margin:8px 0}#chap{columns:2}#chap a{display:block;padding:4px}#stats{color:#ffd399}h2{font-size:19px} @media(max-width:670px){label{flex:1 0 45%}#chap{columns:1}main{padding:12px}}
 #run{background:#ffc46b;font-weight:700}#answers article{border-left:4px solid #007c70}#answers article>a:first-child{font-weight:650}#answers article p{line-height:1.65}#answers button{font-size:14px}#quick button{font-size:14px}#query{min-width:0}.direct{background:#eefaf6;border:1px solid #70aca2!important}.direct p{font-size:18px;line-height:1.6}.direct h2{font-size:24px;margin:6px 0}.direct small{font-size:14px}.direct b{font-size:16px}summary{font-size:16px}label{font-size:14px} #query{min-width:0}.proof{background:white;border-left:4px solid #cc8414;margin:16px 0;padding:16px}.proof mark{background:#ffe188;color:#16293a;font-weight:650;padding:2px 0}.proof button{display:block;margin-top:12px;font-size:14px}.proof span{color:#52616a}.proof p{overflow-wrap:anywhere}[hidden]{display:none!important}#categories{scroll-margin-top:8px;gap:6px}#categories button,#tools button{padding:8px 10px;font-size:14px}#categories button[aria-pressed=true],#answers .proof button{background:#00665d;color:white}#shelf{display:grid;grid-template-columns:31% minmax(0,1fr);background:white;border:1px solid #c8d7d4;border-radius:10px;overflow:hidden;margin-bottom:18px}#files,#pageText{position:relative;overflow:auto;overscroll-behavior:contain}#files{max-height:62vh;background:#f7faf9;border-right:1px solid #cededc}#files button{border:0;border-bottom:1px solid #dce5e3;text-align:left;width:100%;border-radius:0;padding:14px;font-weight:550}#files button[aria-pressed=true]{background:#d8efea;box-shadow:inset 4px 0 #007569}#files small{display:block;margin-top:6px;color:#465d68;font-weight:400}#view{padding:16px;min-width:0;scroll-margin:8px}#heading{font-size:18px}#tools,#original{gap:6px;align-items:center;margin:6px 0 10px}#tools input{width:68px;padding:8px}#tools select{width:auto;max-width:190px;font-size:14px;padding:9px}#pageText{height:40vh;border-top:1px solid #dce5e3;padding:12px 8px 18px 0;line-height:1.8;overflow-wrap:anywhere}#status{font-size:14px;color:#44616f}button:disabled{opacity:.5;cursor:default}#backDocs{display:none}@media(max-width:720px){#shelf{display:block}#files{max-height:23vh}#backDocs{display:inline-block}#pageText{height:46vh}#view{padding:12px}#categories button{font-size:14px}} #paper{height:66vh;overflow:auto;background:#dce4e7;position:relative;overscroll-behavior:contain;padding:4px}#paper .sheet{background:white;position:relative;margin:auto;box-shadow:0 1px 6px #203f4f33}#paper span{position:absolute;background:#ffda30c9;mix-blend-mode:multiply;pointer-events:none}#viewmode button,#pdfTools button{padding:6px 10px;font-size:14px}#viewmode button[aria-pressed=true]{background:#00665d;color:white}#viewmode{margin:5px 0}#pdfTools{margin:7px 0}#files{max-height:84vh}#shelf.wide{grid-template-columns:minmax(0,1fr)}#shelf.wide #files{display:none}.wide #paper{height:78vh}#view{padding:12px}#viewmode #wide{margin-left:auto}@media(max-width:720px){#files{max-height:20vh}#paper{height:60vh}} #original .save{background:#00695f;color:white;padding:9px 14px;border-radius:8px;text-decoration:none;font-weight:650}
-@media(max-width:720px){main,header>section{padding:12px}select,input{font-size:16px}#view{padding:8px}#paper{height:65svh}#original a,summary,article,#heading{overflow-wrap:anywhere}button,select{min-height:42px}#tools,#original{flex-wrap:wrap}#matches{max-width:100%}}#results article{background:white;border:1px solid #ccd9dc;padding:16px;border-radius:10px;margin:10px 0;overflow-wrap:anywhere}#results h3{margin:4px 0;font-size:17px}#results p{margin:9px 0}#results nav{justify-content:space-between}#results button{background:#12665f;color:white}#status{overflow-wrap:anywhere}#quick{max-height:90px;overflow:auto}#quick button{flex-shrink:0}#categories{position:relative;display:flex;flex-wrap:nowrap;overflow:auto;padding-bottom:8px}#categories button{white-space:nowrap;flex-shrink:0}#results mark{background:#fff0aa}#answers h2{font-size:21px}#answers article{overflow-wrap:anywhere}</style>
+@media(max-width:720px){main,header>section{padding:12px}select,input{font-size:16px}#view{padding:8px}#paper{height:65svh}#original a,summary,article,#heading{overflow-wrap:anywhere}button,select{min-height:42px}#tools,#original{flex-wrap:wrap}#matches{max-width:100%}}#results article{background:white;border:1px solid #ccd9dc;padding:16px;border-radius:10px;margin:10px 0;overflow-wrap:anywhere}#results h3{margin:4px 0;font-size:17px}#results p{margin:9px 0}#results nav{justify-content:space-between}#results button{background:#12665f;color:white}#status{overflow-wrap:anywhere}#quick{max-height:90px;overflow:auto}#quick button{flex-shrink:0}#categories{position:relative;display:flex;flex-wrap:nowrap;overflow:auto;padding-bottom:8px}#categories button{white-space:nowrap;flex-shrink:0}#results mark{background:#fff0aa}#answers h2{font-size:21px}#answers article{overflow-wrap:anywhere}#aiRow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:6px 0}#aiRow button{font-weight:650}#aiState{color:#d8e9f1;flex:1 1 170px}#aiOutput article,#aiOutput>p{padding:16px;background:white;border-left:4px solid #b17223;overflow-wrap:anywhere}#aiOutput article>p,#answers article.direct>p{font-size:18px;line-height:1.6}#aiOutput details,#answers details{padding:8px 0}#answers article nav button{text-align:left}#aiOutput:empty{display:none}#stopAI[hidden]{display:none}</style>
 <header><section><small>INDIA &nbsp; / &nbsp; ELECTION REFERENCE LIBRARY</small><h1>Election desk</h1><div id="stats">Loading the search index…</div>
-<p style="display:flex;gap:8px"><input maxlength="160" id="query" type=search aria-label="Search" placeholder='Search rules, forms, circulars or ask a question'><button id=run>Search</button></p>
+<p style="display:flex;gap:8px"><input maxlength="260" id="query" type=search aria-label="Search" placeholder='Search rules, forms, circulars or ask a question'><button id=run>Search</button></p>
 <nav><label>Mode<select id="mode"><option>Ask a question</option><option>Exact search</option></select></label><label>Role<select id="role"><option value="">All roles</option><option>RO</option><option>DEO</option><option>ERO</option></select></label><label>Subject<select id="topic"><option value="">All subjects</option></select></label><label>Material<select id="kind"><option value="">All materials</option></select></label><label>Within<select id="book"><option value="">All documents</option></select></label><button id="reset">Reset</button></nav>
-<small>Ask in English or use common Hindi election terms. Try “Rule 49MA”, Form 17-C or नामांकन. Use double quotes for a phrase. Choose Ranked pages to compare sources.</small></section></header>
-<main><nav id="quick"></nav><div id="status" aria-live="polite"></div><nav id="categories" aria-label="Document categories"></nav><section id="answers"></section><section id="results" hidden></section>
+<div id="aiRow"><label>Answer language<select id="reply"><option>Auto</option><option>English</option><option>हिन्दी</option><option>Hinglish</option></select></label><button id="localAI" disabled>Use on-device AI</button><button id="stopAI" hidden>Stop</button><small id="aiState" aria-live="polite"></small></div><small>Search in English, हिन्दी or Hinglish. Quick answers cover common topics. AI drafts run on your device and can make mistakes. The optional model downloads from Hugging Face. No account or key required. Try “Rule 49MA”, Form 17-C or नामांकन. Use double quotes for a phrase. Choose Ranked pages to compare sources.</small></section></header>
+<main><section id="aiOutput" aria-live="polite"></section><nav id="quick"></nav><div id="status" aria-live="polite"></div><nav id="categories" aria-label="Document categories"></nav><section id="answers"></section><section id="results" hidden></section>
 <section id="shelf"><div id="files" aria-label="Matching PDFs"></div>
 <div id="view"><b id="heading"></b><nav id="original"></nav>
 <nav id="tools"><select aria-label="Jump to matching page" id="matches"></select><button id="previous">Previous</button><input aria-label="PDF page number" id="number" type="number" min="1"><span id="outof"></span><button id="next">Next</button><button id="backDocs">Categories</button></nav>
@@ -296,8 +296,8 @@ function near(a,b){
 }
 function interpret(raw){
  let q=' '+norm(raw.replace(/[०-९]/g,c=>String(c.charCodeAt(0)-2406)))+' ';
- for(let [k,v] of phrases)q=q.replaceAll(' '+k+' ',' '+v+' ');
- q=canonical(q).replace(/^49 ?([a-z]{1,2})$/,'rule 49$1').replace(/^(17|21|13) ?([a-z])$/,'form $1$2');
+ for(let [k,v] of phrases)if(q.includes(' '+k+' '))q=q.replaceAll(' '+k+' ',' '+v+' ').replace(/\s+/g,' ');
+ q=canonical(q).replace(/\bform (17|13|21) ([a-z])\b/g,'form $1$2').replace(/^49 ?([a-z]{1,2})$/,'rule 49$1').replace(/^(17|21|13) ?([a-z])$/,'form $1$2');
  if(/^(?:rule|section|form) \d+ [a-z]{1,2}$/.test(q))q=q.replace(/ (\w{1,2})$/,'$1');
  return q.split(' ').map(w=>{
  if(!/^[a-z]{6,17}$/.test(w)||lexicon.has(w)||skip.has(w)||/onboard/.test(w))return w;
@@ -472,12 +472,188 @@ function passageQA(question,allowed){
  }
  return res.sort((a,b)=>b.score-a.score)
 }
+const altTerms=[
+ ['चुनाव याचिका|निर्वाचन याचिका|चुनावी याचिका|chunav yachika','election petition'],['मतदाता बनने|वोटर बनने|voter banne|voter id banane','voter registration'],['जोड़ने|जुड़वाने|लिखवाने|कितनी होनी चाहिए',' '],
+ ['विधानसभा चुनाव|vidhan sabha chunav','assembly'],['निर्दलीय प्रत्याशी|निर्दलीय उम्मीदवार|निर्दलीय|nirdaliya|nirdaliye|independant','independent'],
+ ['उम्मीदवार|उम्मीदवारों|प्रत्याशी|अभ्यर्थी|pratyashi|ummidwar','candidate'],['प्रस्तावक चाहिए|प्रस्तावक लगते हैं|प्रस्तावक होने चाहिए|proposers chahiye|prastavak chahie','proposers'],
+ ['सिक्योरिटी डिपॉजिट|जमानत की राशि|ज़मानत राशि|जमानत रकम|जमानत धन राशि|जमानत धन|जमानत की रकम|जमानत की धनराशि|जमानत धनराशी|jamanat ki rashi|zamanat rashi|jamanat ki rakam|जमानत का पैसा','security deposit'],
+ ['जब्त|जब्त होगी|जब्ती|जप्त|जब्त होती है|jabt|zabt','forfeited'],['वापस|refund kab|wapas','refund'],
+ ['नामांकन दाखिल|नामांकन भरने|नामांकन जमा|नामांकन जमा करने|नामांकन दाखिल करने|namankan bharne','filing nomination'],['बजे तक|किस समय|कितने बजे|kitne baje|kab tak|कब तक','time'],
+ ['दाखिल|जमा करना|जमा|jama|dakhil|bharna','submit'],['खर्च का हिसाब|खर्च का लेखा|खर्च का ब्यौरा|व्यय लेखा|खर्चे का हिसाब|खर्च का खाता|खर्च का विवरण|व्यय का लेखा|व्यय विवरण|चुनाव खर्च का हिसाब|kharch ka hisab|kharch ka hisaab|kharcha|kharch|चुनावी खर्च का हिसाब','expenditure account'],
+ ['कितने दिनों में|कितने दिन में|कितने दिन के अंदर|kitne din mein|kitne din me|kitne din ke andar','how many days'],
+ ['मतदान अभिकर्ता|पोलिंग एजेंट|मतदान एजेंट','polling agent'],['प्रति|कॉपी|नकल|prati|kisko milti','copy'],
+ ['चुनाव|निर्वाचन|chunav|chunaav','election'],['रिटर्निंग ऑफिसर|निर्वाचन अधिकारी','returning officer'],['नियुक्ति|नियुक्त|niyukt','appoints'],
+ ['वीवीपैट|वी वी पैट|वीवीपैट की','vvpat'],['गलत पर्ची|गलत नाम|गलत निशान|galat parchi|galat slip|wrong slip|पर्ची गलत|slip galat','wrong slip'],['शिकायत|shikayat','complaint'],
+ ['किसी और ने वोट डाल दिया|किसी ने पहले ही वोट डाल दिया|पहले ही वोट डाल चुका|पहले ही वोट पड़ गया|पहले वोट पड़ चुका|pehle hi vote|पहले ही वोट|टेंडर वोट|टेंडर्ड वोट|निविदत्त मत|tender vote','tendered vote'],
+ ['चुनौती मत|चुनौती शुल्क|चैलेंज वोट|चैलेंज्ड वोट|challenged vote|challenged votes','challenge identity'],['फीस|शुल्क|fees|shulk','fee'],
+ ['दृष्टिहीन|अंधे|नेत्रहीन|अंधा|blind voter','blind elector'],['सहायक|साथी|sathi','companion'],
+ ['न्यूनतम आयु|उम्र|आयु|umar','age'],['मतदाता पंजीकरण|वोटर लिस्ट में नाम|मतदाता सूची में नाम','voter registration'],
+ ['प्रचार|चुनाव प्रचार|prachar|campaign','canvassing'],['कितनी दूर|दूरी|कितने मीटर|kitni dur|kitni door','distance'],
+ ['ईवीएम|ई वी एम','evm'],['ईएसएमएस|ई एस एम एस','esms'],['एजेंसियों|एजेंसियां|एजेंसियाँ','agencies'],['उत्तर प्रदेश','uttar pradesh'],
+ ['मोबाइल फोन','mobile phone'],['निरस्त|खारिज|रद्द','reject'],['नाम वापस|नाम वापस लेने|नाम वापस लेना','withdrawal'],
+ ['कौन कौन|किसे|किसको|किसने|किसके|kaun kaun|kisko|kon','who'],['कितने मत|कितने वोट|kitne vote','how many votes'],
+ ['सकते|सकती|चाहिये|ज़रूरी|जरूरी|होते|लगते|करना|करते|होगा|करनी|किया|जाता|जाती|जाए|करें|हो|अगर|कर|देना|चाहिए|पड़ते|रखनी|करता|प्रक्रिया|बारे|बताएं|और|के लिए|वाला|कहां|किस|hoti|kare|kya kare|karna|hoga|lagte|hota|batao|bataiye|karen|mein|karta|padta|chahie|karni|aur|h|ko|se|par|tak|dena|chahiy',' ']
+];
+phrases.push(...altTerms.flatMap(([k,v])=>k.split('|').map(w=>[w,v])));phrases.sort((a,b)=>b[0].length-a[0].length);
+function language(raw){
+ let choice=$('reply').value;
+ if(choice&&choice!=='Auto')return choice;
+ return /[\u0900-\u097f]/.test(raw)?'हिन्दी':/\b(hai|hain|kitne|kitna|kitni|kya|kaun|ko|namankan|kab|kare|kaise|chahiye|mein|ka|ke|ki|me|hoga|kisko|hoti|chunav|prastavak)\b/i.test(raw)?'Hinglish':'English'
+}
+function lookupPack(q){
+ const has=re=>re.test(q);
+ if(has(/\b(202[5-9]|latest|amendment|current|rajya sabha|municipal|panchayat|council|refund|forfeit\w*|online|upload|false|penalty|reject\w*|missing|cancel|disqualifi\w*|invalid|exception|change|mismatch|damaged|lost|duplicate)\b/))return [];
+ let list=[];
+ for(let [id,test] of [
+ ['petition',/election petition.*(time|days|when|file|deadline|submit)|(?:when|days|deadline|time|submit|who can file).*election petition|section 81\b/],
+ ['age',/\b(age|old)\b.*(registration|electoral roll|voter)|(?:registration|electoral roll|voter).*\bage\b/],
+ ['filing',/nomination.*(baje|hours|time|who can file)|who (can|may) (file|submit).*nomination|time.*nomination/],
+ ['appointment',/appoints?.*presiding officer|presiding officer.*appoint/],
+ ['distance',/canvassing.*(distance|metres|meters|polling station)|(?:distance|how far|polling station).*canvassing|section 130\b/],
+ ['proposers',/\b(proposers?|propose|prastavak)\b/],['papers',/four nomination|section 33 6|maximum nomination|how many nomination papers?\b|nomination papers?.*(limit|maximum|how many)/],
+ ['deposit',/security deposit|section 34 1|nomination (deposit|fee)|deposit.*assembly/],
+ ['mock',/mock poll.*(votes?|number|minimum|how many)|how many.*mock poll|^mock poll$/],
+ ['expense',/expenditure.*(deadline|days|time|submit|lodge|when)|(?:when|days|time|submit|deadline).*expenditure|section 78\b/],
+ ['copy',/form 17c\b|rule 49s\b/],['complaint',/rule 49ma\b|vvpat.*(wrong|complaint|test vote)|(wrong slip|complaint).*vvpat/],
+ ['tender',/tendered vote|already voted|vote already cast|rule 49p\b|form 17b\b/],
+ ['challenge',/challeng\w*.*(fee|cost|rupees|amount)|fee.*challeng|rule 49j\b/],
+ ['blind',/blind.*(companion|assist|accompany|helper)|companion.*blind|rule 49n\b/]
+ ])if(has(test))list.push(id);
+ return list.filter(id=>!(id==='age'&&has(/companion|assistant|blind|candidate|proxy/))&&!(id==='filing'&&has(/withdraw|scrutin|after|late|reject/))&&!(id==='appointment'&&has(/absent|absence|replacement/))&&!(id==='copy'&&has(/part ii|part 2|test vote|correction/))&&!(id==='expense'&&has(/party|political|limit of expenditure/))&&!(id==='mock'&&has(/commissioning|percent|random|replacement|training/))&&!(id==='proposers'&&has(/withdraw|scrutiny|attend|subscribe multiple/))&&!(id==='deposit'&&has(/mode|receipt|payable|when|where|how to|deadline/)))
+}
+const packs={
+ petition:['A candidate or elector may petition the High Court within 45 days from the returned candidate’s election date, no earlier than that date. If multiple returned candidates were elected on different dates, use the later date.','उम्मीदवार या निर्वाचक, निर्वाचित उम्मीदवार के निर्वाचन की तारीख से 45 दिनों के भीतर उच्च न्यायालय में याचिका दे सकता है। उससे पहले नहीं। कई निर्वाचित उम्मीदवारों की तारीखें अलग हों तो बाद वाली तारीख लागू है।','Candidate ya elector High Court mein returned candidate ki election date se 45 din ke andar petition de sakta hai, usse pehle nahi. Multiple winners ki dates alag hon to later date use karein.',[51,43,'RPA 1951 · §81(1)','81. Presentation of petitions','later of those two dates]'],[112,202,'Election Law · §81(1)','81. Presentation of petitions','later of those two dates]']],
+ age:['The elector must be at least 18 on the qualifying date and ordinarily resident in the constituency, subject to other eligibility rules.','अन्य पात्रता शर्तों के अधीन, अर्हता तिथि पर आयु कम से कम 18 वर्ष होनी चाहिए और व्यक्ति उस निर्वाचन क्षेत्र का सामान्य निवासी होना चाहिए।','Baaki eligibility conditions ke saath qualifying date par minimum age 18 saal aur constituency mein ordinary residence zaroori hai.',[111,12,'RPA 1950 · §19','19. Conditions of registration','roll for that constituency.'],[112,94,'Election Law · §19','19. Conditions of registration','roll for that constituency.']],
+
+ filing:['The candidate or a proposer must present the nomination in person to the RO or designated ARO at the notified place, between 11 am and 3 pm on a notified day other than a public holiday.','उम्मीदवार या उसका कोई प्रस्तावक अधिसूचित स्थान पर RO या नामित ARO को स्वयं नामांकन पत्र दे। समय सुबह 11 से दोपहर 3 बजे तक है। अधिसूचित दिनों में सार्वजनिक अवकाश छोड़ें।','Candidate ya proposer khud notified place par RO ya designated ARO ko 11 am se 3 pm ke beech nomination de. Notified filing days mein public holiday exclude karein.',[51,25,'RPA 1951 · §33(1)','each candidate shall, either','a public holiday:'],[1,62,'RO Handbook · 5.9.1','5.9.1. All nomination','a public holiday.']],
+ appointment:['The District Election Officer appoints a presiding officer for each polling station. Anyone working for a candidate in that election is ineligible for this appointment.','हर मतदान केंद्र के लिए पीठासीन अधिकारी की नियुक्ति जिला निर्वाचन अधिकारी करता है। इस चुनाव में किसी उम्मीदवार के लिए काम करने वाले व्यक्ति को नियुक्त नहीं किया जा सकता।','Har polling station ke liye Presiding Officer ko DEO appoint karta hai. Is election mein kisi candidate ke liye kaam karne wale ko appoint nahi kar sakte.',[51,22,'RPA 1951 · §26(1)','26. Appointment of presiding officers','in or about the election:'],[17,97,'Presiding Officer Handbook · §26','The District Election Oﬃcer shall appoint','in or about the election.']],
+ distance:['Section 130 prohibits canvassing on poll day inside the polling station and within 100 metres of it, including on private premises. Check any wider local restrictions separately.','धारा 130 के अनुसार मतदान के दिन मतदान केंद्र के अंदर और उससे 100 मीटर के भीतर निजी या सार्वजनिक स्थान पर प्रचार प्रतिबंधित है। अधिक दूरी वाले स्थानीय आदेश अलग से जाँचें।','Poll day par polling station ke andar aur 100 metre ke daayre mein private ya public jagah par canvassing mana hai. Local restrictions bhi check karein.',[51,58,'RPA 1951 · §130(1)(a)','130. Prohibition of canvassing','canvassing for votes;'],[17,60,'Presiding Officer Handbook','Canvassing within 100 m','an electoral oﬀence.']],
+
+ proposers:[
+ 'One constituency elector can propose a candidate of a recognised national party or a state party recognised there. Other candidates, including independents, need ten constituency electors.',
+ 'मान्यता प्राप्त राष्ट्रीय दल या उस राज्य में मान्यता प्राप्त राज्य दल के उम्मीदवार को उसी निर्वाचन क्षेत्र का एक प्रस्तावक चाहिए। निर्दलीय और अन्य उम्मीदवारों को उसी क्षेत्र के दस मतदाता प्रस्तावक चाहिए।',
+ 'Recognised national party ya us state mein recognised state party ke candidate ko us constituency ka 1 proposer chahiye. Independent aur baaki candidates ko wahin ke 10 electors chahiye.',
+ [51,25,'RPA 1951 · §33(1)','each candidate shall, either','being electors of the constituency:'],[45,5,'ECI · 10.1.1–10.2','10.1.1 One','as proposers.']],
+ papers:['A candidate can submit at most four nomination papers in the same constituency.','एक उम्मीदवार एक निर्वाचन क्षेत्र से अधिकतम चार नामांकन पत्र दाखिल कर सकता है।','Ek candidate ek constituency mein maximum 4 nomination papers de sakta hai.',[51,26,'RPA 1951 · §33(6)','Provided that not more than four','same constituency.'],[1,62,'RO Handbook · 5.10.1','5.10.1. Under','same constituency.']],
+ deposit:['Assembly deposit: ₹10,000 (SC/ST ₹5,000). Lok Sabha: ₹25,000 (SC/ST ₹12,500). The concession applies even in a general constituency.','विधानसभा के लिए जमानत ₹10,000 और लोकसभा के लिए ₹25,000 है। SC/ST उम्मीदवारों के लिए क्रमशः ₹5,000 और ₹12,500 है, सामान्य सीट पर भी।','Assembly ki deposit ₹10,000 aur Lok Sabha ki ₹25,000 hai. SC/ST candidates ke liye ₹5,000 aur ₹12,500 hai, general seat par bhi.',[51,27,'RPA 1951 · §34(1)','(a) in the case of an election from a Parliamentary','five thousand rupees]:'],[1,73,'RO Handbook · 5.21.1–2','5.21.1 Under','general constituency.']],
+ mock:['For the polling station mock poll, cast at least 50 votes, including at least one for each candidate and NOTA.','मतदान केंद्र पर मॉक पोल में कम से कम 50 वोट डालें। प्रत्येक उम्मीदवार और NOTA को कम से कम एक वोट दें।','Polling station mock poll mein kam se kam 50 votes daalein. Har candidate aur NOTA ko minimum 1 vote dein.',[17,27,'Presiding Officer Handbook','The Commission’s latest guideline stipulates','including NOTA.'],[18,7,'Polling instructions','At least 50 votes','Candidates/Agents.']],
+ expense:['For a single returned candidate, each contesting candidate must lodge a true copy of the expense account with the DEO within 30 days. Exclude the result declaration date.','एक निर्वाचित उम्मीदवार वाली सीट पर हर चुनाव लड़ने वाले उम्मीदवार को खर्च के खाते की सत्य प्रति 30 दिनों में जिला निर्वाचन अधिकारी को देनी है। परिणाम घोषित होने का दिन न गिनें।','Single-winner seat par har contesting candidate ko expenses ki true copy 30 din mein DEO ko deni hai. Result declaration ka din count nahi hota.',[51,42,'RPA 1951 · §78','78. Lodging of account','under section 77.'],[1,76,'RO Handbook · 5.29.2','5.29.2 Further','election is excluded.']],
+ copy:['At close of poll the presiding officer prepares Form 17C and gives each polling agent present an attested copy against receipt, even without a request.','मतदान समाप्त होने पर पीठासीन अधिकारी फॉर्म 17C तैयार करके हर उपस्थित मतदान अभिकर्ता को पावती लेकर सत्यापित प्रति देता है। माँगना आवश्यक नहीं है।','Poll close par Presiding Officer Form 17C banata hai. Har present polling agent ko receipt lekar attested copy deni hai, bina maange bhi.',[113,166,'Rule 49S(1)–(2)','49S. Account','attest it as a true copy.'],[1,209,'RO Handbook · Rule 49S','(k) Under Rule 49S','asking for it.']],
+ complaint:['If a voter alleges the VVPAT slip showed another candidate, warn about the consequences of a false declaration. On receiving a written declaration, make a second Form 17A entry and allow a supervised test vote.','गलत उम्मीदवार की VVPAT पर्ची की शिकायत पर झूठी घोषणा के परिणाम की चेतावनी दें। लिखित घोषणा मिलने पर फॉर्म 17A में दूसरी प्रविष्टि कराकर निगरानी में परीक्षण मत डलवाएँ।','VVPAT par doosra candidate dikhne ki complaint par false declaration ki warning dein. Written declaration milne par Form 17A mein second entry karke supervised test vote karayein.',[113,164,'Rule 49MA(1)–(2)','49MA. Procedure','generated by the printer.'],[1,179,'RO Handbook · 13.37.1','13.37.1. If','generated by the VVPAT.']],
+ tender:['If another person has voted in the elector’s name, verify identity. Once satisfied, obtain the elector’s name in Form 17B and issue a tendered paper ballot. Do not use the EVM for this vote.','किसी और के नाम से वोट पड़ चुका हो तो असली मतदाता की पहचान जाँचें। संतुष्ट होने पर उससे फॉर्म 17B में नाम लिखवाकर निविदत्त मतपत्र दें। यह वोट EVM पर नहीं पड़ता।','Agar kisi aur ne voter ke naam par vote daal diya hai, identity verify karein. Satisfied hone par Form 17B mein naam likhwa kar tendered ballot paper dein. EVM par vote nahi hoga.',[113,164,'Rule 49P(1)–(2)','49P. Tendered','in Form 17B.'],[1,181,'RO Handbook · 13.43','after another person has already voted','not through the voting machine.']],
+ challenge:['A polling agent must first deposit ₹2 in cash with the presiding officer for each identity challenge.','मतदाता की पहचान पर हर चुनौती के लिए मतदान अभिकर्ता को पहले पीठासीन अधिकारी के पास ₹2 नकद जमा करने होंगे।','Har identity challenge ke liye polling agent pehle Presiding Officer ko ₹2 cash deposit kare.',[113,160,'Rule 49J(1)','49J. Challenging','each such challenge.'],[17,77,'Presiding Officer Handbook','may be challenged by a polling agent','in cash.']],
+ blind:['When the presiding officer is satisfied that the elector needs help because of blindness or physical infirmity, a companion aged at least 18 may assist as prescribed.','दृष्टिहीनता या शारीरिक अक्षमता के कारण सहायता आवश्यक होने पर पीठासीन अधिकारी की संतुष्टि के बाद कम से कम 18 वर्ष का साथी नियमानुसार मदद कर सकता है।','Blindness ya physical infirmity ki wajah se help zaroori ho aur Presiding Officer satisfied ho, to 18 saal ya usse bada companion niyamon ke tahat madad kar sakta hai.',[113,164,'Rule 49N(1)','49N. Recording','in accordance with his wishes:'],[1,180,'RO Handbook · Rule 49N','shall permit that elector under Rule 49N','his/her wishes.']]
+};
+let isPack=false,evidence=[],revision=0,active=false,loadedAI=false,controller;
+function evidenceRow(h){
+ const text=pages.get(h.i+'-'+h.p)?.[2];if(!text||text.slice(h.a,h.b)!==h.s)return;
+ let m=h.s.match(/^\s*(?:\d+\[)?(\d+[A-Z]*)\.\s+[A-Z]/);
+ const prefix=m&&[51,111,52,113].includes(h.i)&&!(h.i===113&&(h.p<108||h.p>215))?([51,111].includes(h.i)?'Section ':'Rule ')+m[1]+' · ':'';
+ return {...h,text,part:h.part||prefix+D[h.i].kind,end:h.b,focus:/[\s\S]+/}
+}
+function grounded(q,allowed,area){
+ const ids=lookupPack(q),lang=language($('query').value),idx=['English','हिन्दी','Hinglish'].indexOf(lang);
+ if(!ids.length||ids.length>3)return false;
+ const answers=[];
+ for(let id of ids){
+ const pack=packs[id],refs=[];
+ for(let [i,p,part,left,right] of pack.slice(3)){
+ if(!allowed.has(i))return false;
+ let text=pages.get(i+'-'+p)?.[2]||'',a=text.indexOf(left),end=text.indexOf(right,a);
+ if(a<0||end<a)return false;
+ let b=end+right.length;
+ refs.push(evidenceRow({i,p,part,a,b,s:text.slice(a,b),score:120,fraction:1}))
+ }
+ answers.push({refs,body:pack[idx]||pack[0]})
+ }
+ const card=el('article','');card.className='direct';
+ card.append(el('small','SOURCE-BACKED ANSWER · '+new Set(answers.flatMap(a=>a.refs.map(r=>r.i))).size+' PDFs · '+lang));
+ for(let {refs,body} of answers){
+ let controls=el('nav','');card.append(el('p',body),controls);
+ for(let h of refs){
+ let n=evidence.push(h),b=action('['+n+'] '+h.part+' · p. '+h.p,()=>readMore(h.i,h.p,h.s));controls.append(b)
+ }}
+ for(let [j,h] of evidence.entries()){
+ let d=el('details','');d.append(el('summary','['+(j+1)+'] '+D[h.i].title+' · PDF p. '+h.p),proof(h));card.append(d)
+ }
+ card.append(el('small','Lok Sabha & Assembly · Check current instructions and exceptions in the source.'));
+ isPack=true;area.append(card);ranked=evidence.concat(ranked);return true
+}
+function collectEvidence(){
+ if(evidence.length)return;
+ let seen=new Set;
+ for(let h of ranked){
+ if(h.fraction<.8||h.ocr||seen.has(h.i)||h.score<ranked[0].score-19||/\bCONTENTS\b/.test(h.s))continue;
+ let row=evidenceRow(h);if(!row)continue;
+ evidence.push(row);seen.add(h.i);if(evidence.length===3)break
+ }
+}
+function refreshAI(){
+ const button=$('localAI'),state=$('aiState');
+ button.disabled=active||!$('query').value.trim()||strict;
+ if(active)return;
+ button.textContent=isPack?'Show cited answer':loadedAI?'Ask on-device AI':'Use on-device AI';
+ state.textContent=isPack?'Direct answer ready · Based on '+new Set(evidence.map(h=>h.i)).size+' PDFs':loadedAI?'Model ready · Runs in this browser':'Optional · About 410 MB on first use. Allow 1 GB free storage. Wi-Fi recommended.';
+}
+function draftValid(text,source,n,lang){
+ if(!text||text.length>740||/INSUFFICIENT|<\||<think>|(.{5,30})\1\1/i.test(text))return false;
+ if(lang==='Hinglish'&&!/\b(hai|hain|mein|ko|ke|ki|ka|par|tak|kare|karna|aur|liye|nahi|se)\b/i.test(text))return false;
+ if(lang==='हिन्दी'&&!/[\u0900-\u097f]/.test(text))return false;
+ let clear=text.replace(/\[(\d+)\]/g,'').replace(/,/g,'').replace(/[०-९]/g,c=>String(c.charCodeAt(0)-2406));
+ let numbers=new Set(source.replace(/,/g,'').match(/\d+[a-z]*/gi)?.map(v=>v.toLowerCase()));
+ if((clear.match(/\d+[a-z]*/gi)||[]).some(v=>!numbers.has(v.toLowerCase())))return false;
+ let refs=[...text.matchAll(/\[(\d+)\]/g)].map(m=>+m[1]);
+ return refs.length&&refs.every(v=>v>0&&v<=n)&&!/(?:page|p\.)\s*\d+/i.test(text)
+}
+async function localAnswer(){
+ if(active)return;
+ search();
+ let raw=$('query').value.trim(),lang=language(raw),ver=revision,src=evidence.slice(0,3);
+ if(strict||!raw)return;
+ let panel=$('aiOutput');panel.replaceChildren();
+ if(isPack){
+ tab='Answer';displayTabs();$('answers').scrollIntoView({block:'start'});return;
+ }
+ const note=t=>panel.replaceChildren(el('p',t));
+ if(/\besms\b/.test(interpret(raw))&&/23|uttar|\bup\b|उत्तर प्रदेश/.test(queryText)){note('The PDFs do not establish all 23 UP agencies. पूरी सूची की पुष्टि उपलब्ध दस्तावेज़ों से नहीं होती है।');return}
+ if(!loadedAI&&!window.confirm('Download the free Qwen3 0.6B model from Hugging Face? About 410 MB plus browser cache. Your query and excerpts stay in this browser. Slower phones may run out of memory.'))return;
+ active=true;controller=new AbortController();$('stopAI').hidden=false;refreshAI();
+ let signal=controller.signal,status=t=>{if(!signal.aborted)$('aiState').textContent=t};
+ try{
+ status('Loading AI…');let engine=await import('./ai/local.js');
+ await engine.init(p=>status('Loading model · '+p),signal);loadedAI=true;
+ if(ver!==revision||signal.aborted)return;
+ if(!src.length){
+ status('Finding English search terms…');
+ let rewrite=await engine.ask('Translate this Indian election question into English search keywords only. Do not answer. Keep form and rule numbers. '+raw,signal);
+ if(ver!==revision||signal.aborted)return;
+ if(rewrite&&rewrite.length<145&&/[a-z]{4}/i.test(rewrite)&&!/(.{5,30})\1\1/i.test(rewrite)&&norm(rewrite)!==norm(raw)){
+ note('No strong evidence yet. Check this suggested search before using it.');panel.append(action(rewrite,()=>{$('query').value=rewrite;search()}))
+ }else note('No strong evidence. Try a form number or a shorter question.');
+ return
+ }
+ status('Reading '+src.length+' PDF'+(src.length>1?'s':'')+' on this device…');
+ let source=src.map((h,j)=>'['+(j+1)+'] '+h.part+' '+h.s.trim().slice(0,690)).join('\n');
+ let prompt='Answer an Indian election question using only the excerpts. Write in '+(lang==='हिन्दी'?'Hindi in Devanagari':lang==='Hinglish'?'simple Hindi in Roman letters':lang)+'. Use one or two short sentences. Include bracketed source IDs like [1] after every claim. Use two sources where relevant. Do not invent dates, provisions or page numbers. If unsupported output INSUFFICIENT.\nExcerpts:\n'+source+'\nQuestion: '+raw;
+ let result=(await engine.ask(prompt,signal)||'').trim();
+ if(ver!==revision||signal.aborted)return;
+ if(!draftValid(result,source,src.length,lang)){note('Draft withheld because language, citation or number checks failed. See the source text below. कृपया मूल प्रावधान देखें।');return}
+ let article=el('article','');article.append(el('small','ON-DEVICE AI DRAFT · Check each claim against the cited text'),el('p',result));
+ src.forEach((h,j)=>{let d=el('details','');d.append(el('summary','['+(j+1)+'] '+D[h.i].title+' · PDF p. '+h.p),proof(h));article.append(d)});
+ panel.append(article)
+ }catch(e){if(!signal.aborted&&ver===revision)note('On-device AI unavailable. Check your connection, browser support and storage. Source search remains available.')}
+ finally{active=false;controller=null;$('stopAI').hidden=true;refreshAI()}
+}
+$('localAI').onclick=localAnswer;
+$('reply').onchange=search;
+$('stopAI').onclick=()=>{controller?.abort();$('aiState').textContent='Stopping…'};
+
 function answer(q,allowed){
  const area=$('answers');area.replaceChildren();
  if(!q.trim()||strict)return;
+ ranked=passageQA(q,allowed);if(grounded(q,allowed,area))return;
  let prepared=lookup(q,allowed);
  if(prepared&&(allowed.size===113||allowed.size===112&&/1951/.test(queryText))&&!/\b(202[5-9]|latest|current|updated|upcoming|amendment|1950)\b/.test(q))direct(q,allowed,area);
- ranked=passageQA(q,allowed);
  if(area.childElementCount){let pin=pinpoint(prepared,q);ranked.unshift({i:pin.i,p:pin.p,a:pin.a,b:pin.end,s:pin.text.slice(pin.a,pin.end),score:100,fraction:1});return}
 
  const top=ranked[0],card=el('article','');card.className='direct';
@@ -501,7 +677,7 @@ function answer(q,allowed){
  card.append(el('small','Verify the election type, amendments and later directions before relying on a passage.'));area.append(card)
 }
 function search(){
-clearTimeout(timer);let raw=$('query').value.trim();
+revision++;isPack=false;evidence=[];$('aiOutput').replaceChildren();clearTimeout(timer);let raw=$('query').value.trim();
  strict=$('mode').value==='Exact search'||/["“”]/.test(raw)||/\d+\/\w+\//.test(raw);
  queryText=norm(raw);let q=strict?raw:interpret(raw);
  searchInfo=!strict&&q!==queryText?' · Interpreted as “'+q+'”':'';
@@ -520,7 +696,7 @@ if(keys.length){
  if(!strict&&!candidates.length&&!querySpec(q).required.length&&keys.length&&keys.some(k=>!ignore.has(k)))R.forEach((r,j)=>{if(allowed.has(r[0])&&match(pageWords[j]))candidates.push({j,score:0,cover:1})});
  if(strict)R.forEach((r,j)=>{if(allowed.has(r[0])&&match(pageWords[j]))candidates.push({j,score:0})});
 }
-answer(q,allowed);
+answer(q,allowed);collectEvidence();refreshAI();
 function push(h){let id=h.i+'-'+h.p;if(!rowMap.has(id)){rowMap.set(id,h);preview.push(h)}}
 ranked.forEach(push);
 for(let {j} of candidates){let [i,p]=R[j];push({i,p})}
@@ -536,10 +712,10 @@ if(strict&&/\d+\/\w+\//.test(raw)){
 }
 buildLibrary()}
 for(let id of ['mode','role','topic','kind','book'])$(id).onchange=search;
-$('query').oninput=()=>{clearTimeout(timer);timer=setTimeout(search,450)};
+$('query').oninput=()=>{revision++;$('aiOutput').replaceChildren();clearTimeout(timer);timer=setTimeout(search,450)};
 function start(s){for(let id of ['role','topic','kind','book'])$(id).value='';$('query').value=s;search()}
 $('run').onclick=search;$('query').onkeydown=e=>{if(e.key==='Enter')search()};$('reset').onclick=()=>{$('mode').value='Ask a question';start('')};
-for(let s of ['ESMS agencies','नामांकन की जमानत राशि','Who can attend scrutiny of nominations?','How many proposers are required?', 'Form 26','Security deposit for Assembly','Form 17C','Recount procedure','Who appoints the presiding officer?', 'What is Rule 49MA?', 'How many votes must be cast during the mock poll?']){let a=el('button',s);a.onclick=()=>{$('mode').value='Ask a question';start(s)};$('quick').append(a)}search()
+for(let s of ['Mock poll mein kitne vote chahiye?', 'नामांकन में कितने प्रस्तावक चाहिए?', 'ESMS agencies','नामांकन की जमानत राशि','Who can attend scrutiny of nominations?','How many proposers are required?', 'Form 26','Security deposit for Assembly','Form 17C','Recount procedure','Who appoints the presiding officer?', 'What is Rule 49MA?', 'How many votes must be cast during the mock poll?']){let a=el('button',s);a.onclick=()=>{$('mode').value='Ask a question';start(s)};$('quick').append(a)}search()
 }
 boot().catch(()=>{document.getElementById('stats').textContent='Search could not load. Please refresh in a current browser.'})
 </script>
