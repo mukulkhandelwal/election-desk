@@ -2,8 +2,8 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#193546;font:16px/1.52 system-ui}main,header>section{max-width:1080px;margin:auto;padding:22px}header{background:#123649;color:white;border-top:5px solid #eea553}h1{font:38px Georgia;margin:8px 0}small,label{font-size:13px}label{display:block;flex:1}input,select,button{background:white;border:1px solid #bdcacb;border-radius:6px;padding:10px;color:#143b47;font:inherit;max-width:100%}input,select{width:100%}input{padding:15px;font-size:17px}button{cursor:pointer}button:hover{background:#fff1d9}nav{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0}select{display:block;margin-top:5px}a{color:#00665d;text-decoration-thickness:1px;text-underline-offset:3px}article,details{background:white;padding:16px 20px;margin:10px 0;border:1px solid #dbe1dc;border-radius:8px}summary{cursor:pointer;font-weight:600}article small{display:block;color:#536573;margin:5px 0}article b{font-size:18px}mark{background:#ffe6ac}p{margin:8px 0}#chap{columns:2}#chap a{display:block;padding:4px}#stats{color:#ffd399}h2{font-size:19px} @media(max-width:670px){label{flex:1 0 45%}#chap{columns:1}main{padding:12px}}
 #run{background:#ffc46b;font-weight:700}#quick button{font-size:14px}#query{min-width:0}.direct{background:#eefaf6;border:1px solid #70aca2!important}.direct p{font-size:18px;line-height:1.6}.direct h2{font-size:24px;margin:6px 0}.direct small{font-size:14px}.direct b{font-size:16px}summary{font-size:16px}label{font-size:14px} #query{min-width:0}.proof{background:white;border-left:4px solid #cc8414;margin:16px 0;padding:16px}.proof mark{background:#ffe188;color:#16293a;font-weight:650;padding:2px 0}.proof button{display:block;margin-top:12px;font-size:14px}.proof span{color:#52616a}.proof p{overflow-wrap:anywhere}[hidden]{display:none!important}#categories{scroll-margin-top:8px;gap:6px}#categories button,#tools button{padding:8px 10px;font-size:14px}#categories button[aria-pressed=true],#shelf{display:grid;grid-template-columns:31% minmax(0,1fr);background:white;border:1px solid #c8d7d4;border-radius:10px;overflow:hidden;margin-bottom:18px}#files,#pageText{position:relative;overflow:auto;overscroll-behavior:contain}#files{max-height:62vh;background:#f7faf9;border-right:1px solid #cededc}#files button{border:0;border-bottom:1px solid #dce5e3;text-align:left;width:100%;border-radius:0;padding:14px;font-weight:550}#files button[aria-pressed=true]{background:#d8efea;box-shadow:inset 4px 0 #007569}#files small{display:block;margin-top:6px;color:#465d68;font-weight:400}#view{padding:16px;min-width:0;scroll-margin:8px}#heading{font-size:18px}#tools,#original{gap:6px;align-items:center;margin:6px 0 10px}#tools input{width:68px;padding:8px}#tools select{width:auto;max-width:190px;font-size:14px;padding:9px}#pageText{height:40vh;border-top:1px solid #dce5e3;padding:12px 8px 18px 0;line-height:1.8;overflow-wrap:anywhere}#status{font-size:14px;color:#44616f}button:disabled{opacity:.5;cursor:default}#backDocs{display:none}@media(max-width:720px){#shelf{display:block}#files{max-height:23vh}#backDocs{display:inline-block}#pageText{height:46vh}#view{padding:12px}#categories button{font-size:14px}} #paper{height:66vh;overflow:auto;background:#dce4e7;position:relative;overscroll-behavior:contain;padding:4px}#paper .sheet{background:white;position:relative;margin:auto;box-shadow:0 1px 6px #203f4f33}#paper span{position:absolute;background:#ffda30c9;mix-blend-mode:multiply;pointer-events:none}#viewmode button,#pdfTools button{padding:6px 10px;font-size:14px}#viewmode button[aria-pressed=true]{background:#00665d;color:white}#viewmode{margin:5px 0}#pdfTools{margin:7px 0}#files{max-height:84vh}#shelf.wide{grid-template-columns:minmax(0,1fr)}#shelf.wide #files{display:none}.wide #paper{height:78vh}#view{padding:12px}#viewmode #wide{margin-left:auto}@media(max-width:720px){#files{max-height:20vh}#paper{height:60vh}} #original .save{background:#00695f;color:white;padding:9px 14px;border-radius:8px;text-decoration:none;font-weight:650}
-@media(max-width:720px){main,header>section{padding:12px}select,input{font-size:16px}#view{padding:8px}#paper{height:65svh}#original a,summary,article,#heading{overflow-wrap:anywhere}button,select{min-height:42px}#tools,#original{flex-wrap:wrap}#matches{max-width:100%}}#results article{background:white;border:1px solid #ccd9dc;padding:16px;border-radius:10px;margin:10px 0;overflow-wrap:anywhere}#results h3{margin:4px 0;font-size:17px}#results p{margin:9px 0}#results nav{justify-content:space-between}#results button{background:#12665f;color:white}#status{overflow-wrap:anywhere}#quick{max-height:90px;overflow:auto}#quick button{flex-shrink:0}#categories{position:relative;display:flex;flex-wrap:nowrap;overflow:auto;padding-bottom:8px}#categories button{white-space:nowrap;flex-shrink:0}#results mark{background:#fff0aa}[hidden]{display:none!important}#shelf{display:block}#results article{display:flex;align-items:center;justify-content:space-between;gap:16px}#results .buttons{display:flex;gap:8px;flex-shrink:0;align-items:center}#results .save,#results .buttons button{display:inline-block;background:#00695f;color:white;border:1px solid #00695f;padding:10px 14px;border-radius:8px;text-decoration:none;font:600 15px/1.45 system-ui;text-align:center}#results .buttons button{background:white;color:#00695f}#results .buttons>*:hover{background:#123649;color:white}#results button:disabled{opacity:.4}#results h3{margin-bottom:0}#quick{max-height:none}#quick button{flex-shrink:1}#status{scroll-margin-top:16px}@media(max-width:720px){#results article{align-items:stretch;flex-direction:column;gap:12px}#results .buttons>*{flex:1;padding:10px 5px}#query{font-size:16px}} #tabs{display:grid;grid-template-columns:1fr 1fr;margin:18px 0 10px;border-bottom:2px solid #bacdc9}#tabs button{background:none;border:0;border-radius:8px 8px 0 0;font-size:16px;font-weight:650;padding:12px 4px;color:#365765}#tabs button[aria-selected=true]{background:#0b5656;color:white}#tabs span{display:inline-block;border-radius:15px;padding:2px 7px;background:#e0eeea;color:#0d4f4a;font-size:13px;margin-left:5px}#tabs button:focus-visible{outline:3px solid #eea553}#scope{min-width:0;max-width:100%}#book{max-width:100%}@media(max-width:480px){#tabs button{font-size:14px}#tabs span{margin-left:3px}} #findForm,#hitBar,#hitControls{display:flex;gap:7px;align-items:center}#findForm{margin:14px 0 9px}#find{flex:1;min-width:0;width:0;border:1px solid #8da8a3;padding:11px;font-size:16px}#findForm button:first-of-type{background:#00695f;color:white}#hitBar{flex-wrap:wrap;justify-content:space-between;font-size:14px;margin:8px 0;color:#00695f}#hitControls button{font-size:13px;padding:6px 9px}#pageHits{max-height:clamp(160px,29vh,340px);overflow:auto;border:1px solid #bfd3cf;border-radius:9px;margin:8px 0 14px;scrollbar-gutter:stable}#pageHits button{display:block;width:100%;padding:11px 14px;text-align:left;border:0;border-bottom:1px solid #d9e6e4;border-radius:0;line-height:1.55;font-size:14px;background:white;color:#1c3746;overflow-wrap:anywhere}#pageHits b{display:block;color:#04675e}#pageHits button:hover,#pageHits button[aria-current=true]{background:#e2f4ef;box-shadow:inset 4px 0 #00695f}#pageHits mark,#pageText mark{background:#ffdf72;color:#142933}#results .total{display:inline-block;margin-top:8px;color:#00564e;background:#dff2ec;padding:4px 10px;border-radius:6px;font-size:14px}#results article{cursor:pointer}#results article:hover{border-color:#548d84}#tools{scroll-margin-top:12px}#view #backDocs{font-weight:650}#results article>div:first-child{min-width:0}#hitControls{flex-wrap:wrap}</style>
-<header><section><small>INDIA &nbsp; / &nbsp; ELECTION REFERENCE LIBRARY</small><h1>Election desk</h1><div id="stats">Loading the search index…</div>
+@media(max-width:720px){main,header>section{padding:12px}select,input{font-size:16px}#view{padding:8px}#paper{height:65svh}#original a,summary,article,#heading{overflow-wrap:anywhere}button,select{min-height:42px}#tools,#original{flex-wrap:wrap}#matches{max-width:100%}}#results article{background:white;border:1px solid #ccd9dc;padding:16px;border-radius:10px;margin:10px 0;overflow-wrap:anywhere}#results h3{margin:4px 0;font-size:17px}#results p{margin:9px 0}#results nav{justify-content:space-between}#results button{background:#12665f;color:white}#status{overflow-wrap:anywhere}#quick{max-height:90px;overflow:auto}#quick button{flex-shrink:0}#categories{position:relative;display:flex;flex-wrap:nowrap;overflow:auto;padding-bottom:8px}#categories button{white-space:nowrap;flex-shrink:0}#results mark{background:#fff0aa}[hidden]{display:none!important}#shelf{display:block}#results article{display:flex;align-items:center;justify-content:space-between;gap:16px}#results .buttons{display:flex;gap:8px;flex-shrink:0;align-items:center}#results .save,#results .buttons button{display:inline-block;background:#00695f;color:white;border:1px solid #00695f;padding:10px 14px;border-radius:8px;text-decoration:none;font:600 15px/1.45 system-ui;text-align:center}#results .buttons button{background:white;color:#00695f}#results .buttons>*:hover{background:#123649;color:white}#results button:disabled{opacity:.4}#results h3{margin-bottom:0}#quick{max-height:none}#quick button{flex-shrink:1}#status{scroll-margin-top:16px}@media(max-width:720px){#results article{align-items:stretch;flex-direction:column;gap:12px}#results .buttons>*{flex:1;padding:10px 5px}#query{font-size:16px}} #tabs{display:grid;grid-template-columns:1fr 1fr;margin:18px 0 10px;border-bottom:2px solid #bacdc9}#tabs button{background:none;border:0;border-radius:8px 8px 0 0;font-size:16px;font-weight:650;padding:12px 4px;color:#365765}#tabs button[aria-selected=true]{background:#0b5656;color:white}#tabs span{display:inline-block;border-radius:15px;padding:2px 7px;background:#e0eeea;color:#0d4f4a;font-size:13px;margin-left:5px}#tabs button:focus-visible{outline:3px solid #eea553}#scope{min-width:0;max-width:100%}#book{max-width:100%}@media(max-width:480px){#tabs button{font-size:14px}#tabs span{margin-left:3px}} #findForm,#hitBar,#hitControls{display:flex;gap:7px;align-items:center}#findForm{margin:14px 0 9px}#find{flex:1;min-width:0;width:0;border:1px solid #8da8a3;padding:11px;font-size:16px}#findForm button:first-of-type{background:#00695f;color:white}#hitBar{flex-wrap:wrap;justify-content:space-between;font-size:14px;margin:8px 0;color:#00695f}#hitControls button{font-size:13px;padding:6px 9px}#pageHits{max-height:clamp(160px,29vh,340px);overflow:auto;border:1px solid #bfd3cf;border-radius:9px;margin:8px 0 14px;scrollbar-gutter:stable}#pageHits button{display:block;width:100%;padding:11px 14px;text-align:left;border:0;border-bottom:1px solid #d9e6e4;border-radius:0;line-height:1.55;font-size:14px;background:white;color:#1c3746;overflow-wrap:anywhere}#pageHits b{display:block;color:#04675e}#pageHits button:hover,#pageHits button[aria-current=true]{background:#e2f4ef;box-shadow:inset 4px 0 #00695f}#pageHits mark,#pageText mark{background:#ffdf72;color:#142933}#results .total{display:inline-block;margin-top:8px;color:#00564e;background:#dff2ec;padding:4px 10px;border-radius:6px;font-size:14px}#results article{cursor:pointer}#results article:hover{border-color:#548d84}#tools{scroll-margin-top:12px}#view #backDocs{font-weight:650}#results article>div:first-child{min-width:0}#hitControls{flex-wrap:wrap}#exportBar{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:#123649;color:white;width:min(94%,675px);box-shadow:0 6px 22px #12364944;padding:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;z-index:20;border-radius:12px;font-size:14px}#exportBar span{flex:1 1 160px}#saveExport{color:#ffde93;font-weight:700}#results .buttons:has(.export){display:grid;grid-template-columns:1fr 1fr}#results .buttons .export,#original .export{background:#fff2c8;color:#593d08;border:1px solid #ddbc62;grid-column:1/-1;font-weight:650;border-radius:8px;padding:10px 6px}#original .export:hover,#results .buttons .export:hover{background:#ffe396;color:#483100}@media(max-width:720px){#results .buttons{width:100%}#original .export{width:100%}#results .buttons:has(.export)>*{font-size:14px;padding:10px 4px}} </style>
+<aside id="exportBar" hidden><span id="exportStatus" role="status"></span><a id="saveExport" hidden>Save PDF again</a><button id="cancelExport">Cancel</button></aside><header><section><small>INDIA &nbsp; / &nbsp; ELECTION REFERENCE LIBRARY</small><h1>Election desk</h1><div id="stats">Loading the search index…</div>
 <p style="display:flex;gap:8px"><input maxlength="260" id="query" type=search aria-label="Search PDF titles and content" placeholder='Search titles and PDF text'><button id=run>Search</button></p>
 <nav><label>Role<select id="role"><option value="">All roles</option><option>RO</option><option>DEO</option><option>ERO</option></select></label><label>Material<select id="kind"><option value="">All materials</option></select></label><label id="scope">Within<select id="book"><option value="">All documents</option></select></label><button id="reset">Reset</button></nav>
 <small>Search titles and pages together. Use double quotes to match a phrase. Otherwise each matching word is counted on pages containing all terms.</small></section></header>
@@ -80,7 +80,7 @@ async function engineLoad(){
  await import('./pdf.worker.min.js');let lib=await import('./pdf.min.js');lib.GlobalWorkerOptions.workerSrc=new URL('./pdf.worker.min.js',location.href).href;return lib
 }
 function downloadPDF(i){
- let a=el('a','Download PDF');a.href='./pdf/'+i+'.pdf';a.download=D[i].path.split('/').pop();a.className='save';return a
+ let a=el('a','Full PDF');a.href='./pdf/'+i+'.pdf';a.download=D[i].path.split('/').pop();a.className='save';return a
 }
 async function loadDoc(i,lib){
  return lib.getDocument({url:'./pdf/'+i+'.pdf',rangeChunkSize:262144,disableStream:true,disableAutoFetch:true,standardFontDataUrl:new URL('./standard_fonts/',location.href).href,cMapUrl:new URL('./cmaps/',location.href).href,cMapPacked:true,wasmUrl:new URL('./wasm/',location.href).href,isEvalSupported:false}).promise
@@ -89,6 +89,93 @@ function switchMode(on){
  pdfMode=on;$('paper').hidden=!on;$('pdfTools').hidden=!on;$('pageText').hidden=on;
  $('pdfTab').setAttribute('aria-pressed',String(on));$('textTab').setAttribute('aria-pressed',String(!on));
  if(on)paintPDF();else {viewerSeq++;let m=$('pageText').querySelector('mark');if(m)$('pageText').scrollTop=Math.max(0,m.offsetTop-55)}
+}
+let exporting=false,previousFile;
+function matchDownload(i,hits,term){
+ const b=el('button','Download highlighted pages ('+hits.length+')');
+ b.className='export';b.type='button';
+ b.onclick=()=>exportMatches(i,hits,term);
+ return b
+}
+async function exportMatches(i,hits,term){
+ if(exporting||!hits.length)return;
+ const bar=$('exportBar'),status=$('exportStatus'),save=$('saveExport'),cancel=$('cancelExport');
+ let stopped=false,doc;
+ if(previousFile){URL.revokeObjectURL(previousFile);previousFile=null}
+ exporting=true;bar.hidden=false;save.hidden=true;cancel.textContent='Cancel';
+ cancel.onclick=()=>{stopped=true;bar.hidden=true};
+ const progress=msg=>{status.textContent=msg};
+ progress('Preparing '+hits.length+' matching page(s)…');
+ try{
+ const [lib,{PDFDocument,PDFName,rgb,BlendMode}]=await Promise.all([engine??=engineLoad(),import('./pdf-lib.js')]);
+ if(stopped)return;
+ doc=await loadDoc(i,lib);
+ let bytes=await doc.getData();
+ if(stopped)return;
+ const original=await PDFDocument.load(bytes,{updateMetadata:false,ignoreEncryption:true});
+ const out=await PDFDocument.create();
+ const name=D[i].title;
+ out.setTitle(name+' — '+term);
+ out.setSubject('Matching pages from PDF '+i+' in original order. Search: '+term);
+ out.setCreator('Election Desk');
+ let selected=hits.map(h=>h.p-1);
+ // Internal links could pull unrelated pages into this extract.
+ for(let j of selected)original.getPage(j).node.delete(PDFName.of('Annots'));
+ const extracted=await out.copyPages(original,selected);
+ const labels=[],missing=[],ctx=document.createElement('canvas').getContext('2d');
+ for(let j=0;j<hits.length;j++){
+ if(stopped)return;
+ let {p,spans}=hits[j],copy=extracted[j];
+ progress('Highlighting '+(j+1)+' of '+hits.length+' · Original p. '+p);
+ let page=await doc.getPage(p),v=page.getViewport({scale:1}),tc=await page.getTextContent();
+ let {boxes}=await highlightBoxes(lib,tc,v,ctx,i,p,spans,pages.get(i+'-'+p)[2]);
+ if(!boxes.length)missing.push(p);
+ for(let {x,y,w,h} of boxes){
+ let [x1,y1]=v.convertToPdfPoint(x,y),[x2,y2]=v.convertToPdfPoint(x+w,y+h);
+ copy.drawRectangle({x:Math.min(x1,x2),y:Math.min(y1,y2),width:Math.abs(x2-x1),height:Math.abs(y2-y1),color:rgb(1,.86,.12),opacity:.66,blendMode:BlendMode.Multiply})
+ }
+ out.addPage(copy);labels.push(j,{S:'D',St:p});
+ page.cleanup();await new Promise(resolve=>setTimeout(resolve,0))
+ }
+ if(stopped)return;
+ out.catalog.set(PDFName.of('PageLabels'),out.context.obj({Nums:labels}));
+ progress('Saving highlighted PDF…');
+ const result=await out.save({objectsPerTick:40});
+ if(stopped)return;
+ previousFile=URL.createObjectURL(new Blob([result],{type:'application/pdf'}));
+ save.href=previousFile;
+ save.download=(name.slice(0,74)+' - '+term.slice(0,40)+' - highlighted.pdf').replace(/[\\/:*?"<>|]/g,'_');
+ save.hidden=false;cancel.textContent='Close';
+ progress(hits.length+' matching page(s) ready.'+(missing.length?' Highlight unavailable on original p. '+missing.slice(0,8).join(', ')+(missing.length>8?'…':''):''));
+ save.click()
+ }catch(e){
+ if(!stopped){cancel.textContent='Close';progress('Could not create this extract. Retry with a narrower search or download the full PDF.');console.error(e)}
+ }finally{exporting=false;if(doc)doc.destroy().catch(()=>{})}
+}
+
+async function highlightBoxes(lib,tc,v,ctx,i,n,targets,body){
+ let rects=targets.length?ranges(tc.items.filter(t=>t.str),targets,body):[],ocr=false;
+ if(targets.length&&!rects.length){
+ let table=await(scans??=fetch('./ocr.dat').then(unzip).then(r=>r.json()));let lines=table[i+'-'+n]||[];rects=ranges(lines,targets,body);ocr=!!rects.length
+ }
+
+ let boxes=[];
+ for(let [it,a,b,len] of rects){
+ let x,y,w,h;
+ if(ocr){let [l,t,width,height]=it.box;x=l*v.width;y=t*v.height;w=width*v.width;h=height*v.height}
+ else{
+ let tr=lib.Util.transform(v.transform,it.transform),st=tc.styles[it.fontName]||{};
+ h=Math.hypot(tr[2],tr[3]);w=it.width*v.scale;x=tr[4];y=tr[5]-h*(st.ascent||.84);
+ if(Math.abs(tr[1])>0.01)continue
+ }
+ if(!w||!h)continue;
+ let raw=Array.from(it.str),count=0,L=0,H=raw.length;
+ for(let k=0;k<raw.length;k++){let step=cleanPDF(raw[k]).length;if(step&&count<=a)L=k;count+=step;if(count>=b){H=k+1;break}}
+ ctx.font='100px '+(ocr?'sans-serif':tc.styles[it.fontName]?.fontFamily||'serif');
+ let width=ctx.measureText(it.str).width||1,from=a===0?0:ctx.measureText(raw.slice(0,L).join('')).width/width,to=b===len?1:ctx.measureText(raw.slice(0,H).join('')).width/width;
+ boxes.push({x:x+w*from,y,w:Math.max(1,w*(to-from)),h:h*1.07})
+ }
+ return {boxes,ocr}
 }
 async function paintPDF(){
  const seq=++viewerSeq,i=current,n=pg,wrap=$('paper'),state=$('pdfState'),body=pages.get(i+'-'+n)?.[2]||'',targets=readerHits.find(h=>h.p===n)?.spans||[];
@@ -104,26 +191,11 @@ async function paintPDF(){
  sheet.className='sheet';sheet.style.width=v.width+'px';sheet.style.height=v.height+'px';canvas.width=Math.ceil(v.width*ratio);canvas.height=Math.ceil(v.height*ratio);canvas.style.width='100%';canvas.style.height='100%';sheet.append(canvas);
  let [,tc]=await Promise.all([page.render({canvasContext:ctx,viewport:v,transform:[ratio,0,0,ratio,0,0]}).promise,page.getTextContent()]);
  if(seq!==viewerSeq)return;
- let rects=targets.length?ranges(tc.items.filter(t=>t.str),targets,body):[],ocr=false;
- if(targets.length&&!rects.length){
- let table=await(scans??=fetch('./ocr.dat').then(unzip).then(r=>r.json()));let lines=table[i+'-'+n]||[];rects=ranges(lines,targets,body);ocr=!!rects.length
- }
+ const {boxes,ocr}=await highlightBoxes(lib,tc,v,ctx,i,n,targets,body);
  if(seq!==viewerSeq)return;
  let top=Infinity,left=Infinity;
- for(let [it,a,b,len] of rects){
- let x,y,w,h;
- if(ocr){let [l,t,width,height]=it.box;x=l*v.width;y=t*v.height;w=width*v.width;h=height*v.height}
- else{
- let tr=lib.Util.transform(v.transform,it.transform),st=tc.styles[it.fontName]||{};
- h=Math.hypot(tr[2],tr[3]);w=it.width*v.scale;x=tr[4];y=tr[5]-h*(st.ascent||.84);
- if(Math.abs(tr[1])>0.01)continue
- }
- if(!w||!h)continue;
- let raw=Array.from(it.str),count=0,L=0,H=raw.length;
- for(let k=0;k<raw.length;k++){let step=cleanPDF(raw[k]).length;if(step&&count<=a)L=k;count+=step;if(count>=b){H=k+1;break}}
- ctx.font='100px '+(ocr?'sans-serif':tc.styles[it.fontName]?.fontFamily||'serif');
- let width=ctx.measureText(it.str).width||1,from=a===0?0:ctx.measureText(raw.slice(0,L).join('')).width/width,to=b===len?1:ctx.measureText(raw.slice(0,H).join('')).width/width;
- let hi=el('span','');Object.assign(hi.style,{left:x+w*from+'px',top:y+'px',width:Math.max(1,w*(to-from))+'px',height:h*1.07+'px'});sheet.append(hi);if(y<top){top=y;left=x+w*from}
+ for(let {x,y,w,h} of boxes){
+ let hi=el('span','');Object.assign(hi.style,{left:x+'px',top:y+'px',width:w+'px',height:h+'px'});sheet.append(hi);if(y<top){top=y;left=x}
  }
  wrap.replaceChildren(sheet);wrap.scrollTop=isFinite(top)?Math.max(0,top-wrap.clientHeight*.27):0;wrap.scrollLeft=isFinite(left)?Math.max(0,left-50):0;
  state.textContent='PDF '+n+' / '+doc.numPages+(isFinite(top)?ocr?' · Approximate OCR highlight':' · Search terms highlighted':targets.length?' · No reliable match on this page':'');
@@ -150,7 +222,7 @@ function showPage(n){
  $('prevHit').disabled=$('nextHit').disabled=readerHits.length===1&&!!best;
  $('heading').textContent=d.title;$('number').value=pg;$('number').max=d.n;$('outof').textContent='of '+d.n;
  $('previous').disabled=pg===1;$('next').disabled=pg===d.n;
- $('original').replaceChildren(downloadPDF(current),link(current,pg,'Open in new tab · p. '+pg,true),el('small',([17, 39, 54, 71, 73, 98, 100, 109].includes(current)?'':'')+(ocr?'OCR · Verify against the original':'Indexed text')));
+ $('original').replaceChildren(downloadPDF(current),...(readerHits.length?[matchDownload(current,readerHits,$('find').value.trim())]:[]),link(current,pg,'Open in new tab · p. '+pg,true),el('small',([17, 39, 54, 71, 73, 98, 100, 109].includes(current)?'':'')+(ocr?'OCR · Verify against the original':'Indexed text')));
  let out=$('pageText');out.replaceChildren();out.scrollTop=0;
  if(!body.trim())out.textContent='No indexed text on this page. Select Original PDF to view the scan.';
  else markedText(out,body,best?.spans||[]);
@@ -214,7 +286,7 @@ function readerSearch(page,initial=false){
  let chosen=readerHits.some(h=>h.p===page)?page:readerHits[0]?.p||page;
  showPage(chosen)
 }
-$('find').oninput=()=>{clearTimeout(readerTimer);readerTimer=setTimeout(()=>readerSearch(pg),220)};
+$('find').oninput=()=>{$('original').querySelector('.export')?.remove();clearTimeout(readerTimer);readerTimer=setTimeout(()=>readerSearch(pg),220)};
 $('findForm').onsubmit=e=>{e.preventDefault();readerSearch(pg)};
 $('clearFind').onclick=()=>{$('find').value='';readerSearch(pg);$('find').focus()};
 $('prevHit').onclick=()=>showPage([...readerHits].reverse().find(h=>h.p<pg)?.p||readerHits.at(-1).p);
@@ -249,8 +321,8 @@ function list(){
  const visit=()=>readMore(i,historyPages.get(i)||hits?.[0].p||1);
  let open=action(hits?'View matches':'Read PDF',visit);
  row.onclick=e=>{if(!e.target.closest('button,a'))visit()};
-  let save=downloadPDF(i);save.setAttribute('aria-label','Download PDF — '+d.title);
- buttons.append(open,save);row.append(info,buttons);box.append(row)
+  let save=downloadPDF(i);save.setAttribute('aria-label','Download full PDF — '+d.title);
+ buttons.append(open,save);if(hits)buttons.append(matchDownload(i,hits,lastInput));row.append(info,buttons);box.append(row)
  }
  if(filtered.length>10){let end=el('nav',''),back=action('Previous',()=>go(-1)),more=action('Next',()=>go(1));back.disabled=prev.disabled;more.disabled=next.disabled;end.append(back,more);box.append(end)}
 }
