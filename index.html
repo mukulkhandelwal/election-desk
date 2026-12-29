@@ -2,16 +2,16 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#193546;font:16px/1.52 system-ui}main,header>section{max-width:1080px;margin:auto;padding:22px}header{background:#123649;color:white;border-top:5px solid #eea553}h1{font:38px Georgia;margin:8px 0}small,label{font-size:13px}label{display:block;flex:1}input,select,button{background:white;border:1px solid #bdcacb;border-radius:6px;padding:10px;color:#143b47;font:inherit;max-width:100%}input,select{width:100%}input{padding:15px;font-size:17px}button{cursor:pointer}button:hover{background:#fff1d9}nav{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0}select{display:block;margin-top:5px}a{color:#00665d;text-decoration-thickness:1px;text-underline-offset:3px}article,details{background:white;padding:16px 20px;margin:10px 0;border:1px solid #dbe1dc;border-radius:8px}summary{cursor:pointer;font-weight:600}article small{display:block;color:#536573;margin:5px 0}article b{font-size:18px}mark{background:#ffe6ac}p{margin:8px 0}#chap{columns:2}#chap a{display:block;padding:4px}#stats{color:#ffd399}h2{font-size:19px} @media(max-width:670px){label{flex:1 0 45%}#chap{columns:1}main{padding:12px}}
 #run{background:#ffc46b;font-weight:700}#quick button{font-size:14px}#query{min-width:0}.direct{background:#eefaf6;border:1px solid #70aca2!important}.direct p{font-size:18px;line-height:1.6}.direct h2{font-size:24px;margin:6px 0}.direct small{font-size:14px}.direct b{font-size:16px}summary{font-size:16px}label{font-size:14px} #query{min-width:0}.proof{background:white;border-left:4px solid #cc8414;margin:16px 0;padding:16px}.proof mark{background:#ffe188;color:#16293a;font-weight:650;padding:2px 0}.proof button{display:block;margin-top:12px;font-size:14px}.proof span{color:#52616a}.proof p{overflow-wrap:anywhere}[hidden]{display:none!important}#categories{scroll-margin-top:8px;gap:6px}#categories button,#tools button{padding:8px 10px;font-size:14px}#categories button[aria-pressed=true],#shelf{display:grid;grid-template-columns:31% minmax(0,1fr);background:white;border:1px solid #c8d7d4;border-radius:10px;overflow:hidden;margin-bottom:18px}#files,#pageText{position:relative;overflow:auto;overscroll-behavior:contain}#files{max-height:62vh;background:#f7faf9;border-right:1px solid #cededc}#files button{border:0;border-bottom:1px solid #dce5e3;text-align:left;width:100%;border-radius:0;padding:14px;font-weight:550}#files button[aria-pressed=true]{background:#d8efea;box-shadow:inset 4px 0 #007569}#files small{display:block;margin-top:6px;color:#465d68;font-weight:400}#view{padding:16px;min-width:0;scroll-margin:8px}#heading{font-size:18px}#tools,#original{gap:6px;align-items:center;margin:6px 0 10px}#tools input{width:68px;padding:8px}#tools select{width:auto;max-width:190px;font-size:14px;padding:9px}#pageText{height:40vh;border-top:1px solid #dce5e3;padding:12px 8px 18px 0;line-height:1.8;overflow-wrap:anywhere}#status{font-size:14px;color:#44616f}button:disabled{opacity:.5;cursor:default}#backDocs{display:none}@media(max-width:720px){#shelf{display:block}#files{max-height:23vh}#backDocs{display:inline-block}#pageText{height:46vh}#view{padding:12px}#categories button{font-size:14px}} #paper{height:66vh;overflow:auto;background:#dce4e7;position:relative;overscroll-behavior:contain;padding:4px}#paper .sheet{background:white;position:relative;margin:auto;box-shadow:0 1px 6px #203f4f33}#paper span{position:absolute;background:#ffda30c9;mix-blend-mode:multiply;pointer-events:none}#viewmode button,#pdfTools button{padding:6px 10px;font-size:14px}#viewmode button[aria-pressed=true]{background:#00665d;color:white}#viewmode{margin:5px 0}#pdfTools{margin:7px 0}#files{max-height:84vh}#shelf.wide{grid-template-columns:minmax(0,1fr)}#shelf.wide #files{display:none}.wide #paper{height:78vh}#view{padding:12px}#viewmode #wide{margin-left:auto}@media(max-width:720px){#files{max-height:20vh}#paper{height:60vh}} #original .save{background:#00695f;color:white;padding:9px 14px;border-radius:8px;text-decoration:none;font-weight:650}
-@media(max-width:720px){main,header>section{padding:12px}select,input{font-size:16px}#view{padding:8px}#paper{height:65svh}#original a,summary,article,#heading{overflow-wrap:anywhere}button,select{min-height:42px}#tools,#original{flex-wrap:wrap}#matches{max-width:100%}}#results article{background:white;border:1px solid #ccd9dc;padding:16px;border-radius:10px;margin:10px 0;overflow-wrap:anywhere}#results h3{margin:4px 0;font-size:17px}#results p{margin:9px 0}#results nav{justify-content:space-between}#results button{background:#12665f;color:white}#status{overflow-wrap:anywhere}#quick{max-height:90px;overflow:auto}#quick button{flex-shrink:0}#categories{position:relative;display:flex;flex-wrap:nowrap;overflow:auto;padding-bottom:8px}#categories button{white-space:nowrap;flex-shrink:0}#results mark{background:#fff0aa}[hidden]{display:none!important}#shelf{display:block}#results article{display:flex;align-items:center;justify-content:space-between;gap:16px}#results .buttons{display:flex;gap:8px;flex-shrink:0;align-items:center}#results .save,#results .buttons button{display:inline-block;background:#00695f;color:white;border:1px solid #00695f;padding:10px 14px;border-radius:8px;text-decoration:none;font:600 15px/1.45 system-ui;text-align:center}#results .buttons button{background:white;color:#00695f}#results .buttons>*:hover{background:#123649;color:white}#results button:disabled{opacity:.4}#results h3{margin-bottom:0}#quick{max-height:none}#quick button{flex-shrink:1}#status{scroll-margin-top:16px}@media(max-width:720px){#results article{align-items:stretch;flex-direction:column;gap:12px}#results .buttons>*{flex:1;padding:10px 5px}#query{font-size:16px}} </style>
+@media(max-width:720px){main,header>section{padding:12px}select,input{font-size:16px}#view{padding:8px}#paper{height:65svh}#original a,summary,article,#heading{overflow-wrap:anywhere}button,select{min-height:42px}#tools,#original{flex-wrap:wrap}#matches{max-width:100%}}#results article{background:white;border:1px solid #ccd9dc;padding:16px;border-radius:10px;margin:10px 0;overflow-wrap:anywhere}#results h3{margin:4px 0;font-size:17px}#results p{margin:9px 0}#results nav{justify-content:space-between}#results button{background:#12665f;color:white}#status{overflow-wrap:anywhere}#quick{max-height:90px;overflow:auto}#quick button{flex-shrink:0}#categories{position:relative;display:flex;flex-wrap:nowrap;overflow:auto;padding-bottom:8px}#categories button{white-space:nowrap;flex-shrink:0}#results mark{background:#fff0aa}[hidden]{display:none!important}#shelf{display:block}#results article{display:flex;align-items:center;justify-content:space-between;gap:16px}#results .buttons{display:flex;gap:8px;flex-shrink:0;align-items:center}#results .save,#results .buttons button{display:inline-block;background:#00695f;color:white;border:1px solid #00695f;padding:10px 14px;border-radius:8px;text-decoration:none;font:600 15px/1.45 system-ui;text-align:center}#results .buttons button{background:white;color:#00695f}#results .buttons>*:hover{background:#123649;color:white}#results button:disabled{opacity:.4}#results h3{margin-bottom:0}#quick{max-height:none}#quick button{flex-shrink:1}#status{scroll-margin-top:16px}@media(max-width:720px){#results article{align-items:stretch;flex-direction:column;gap:12px}#results .buttons>*{flex:1;padding:10px 5px}#query{font-size:16px}} #tabs{display:grid;grid-template-columns:1fr 1fr;margin:18px 0 10px;border-bottom:2px solid #bacdc9}#tabs button{background:none;border:0;border-radius:8px 8px 0 0;font-size:16px;font-weight:650;padding:12px 4px;color:#365765}#tabs button[aria-selected=true]{background:#0b5656;color:white}#tabs span{display:inline-block;border-radius:15px;padding:2px 7px;background:#e0eeea;color:#0d4f4a;font-size:13px;margin-left:5px}#tabs button:focus-visible{outline:3px solid #eea553}#scope{min-width:0;max-width:100%}#book{max-width:100%}@media(max-width:480px){#tabs button{font-size:14px}#tabs span{margin-left:3px}} </style>
 <header><section><small>INDIA &nbsp; / &nbsp; ELECTION REFERENCE LIBRARY</small><h1>Election desk</h1><div id="stats">Loading the search index…</div>
-<p style="display:flex;gap:8px"><input maxlength="260" id="query" type=search aria-label="Search" placeholder='Search PDF titles, e.g. Returning Officer'><button id=run>Search</button></p>
-<nav><label>Search by<select id="mode"><option value="titles">PDF titles</option><option value="text">Search inside PDFs</option></select></label><label>Role<select id="role"><option value="">All roles</option><option>RO</option><option>DEO</option><option>ERO</option></select></label><label>Subject<select id="topic"><option value="">All subjects</option></select></label><label>Material<select id="kind"><option value="">All materials</option></select></label><label id="scope" hidden>Within<select id="book"><option value="">All documents</option></select></label><button id="reset">Reset</button></nav>
-<small>Find a PDF by title or abbreviation. Choose Search inside PDFs to match all words on a page. Use double quotes for a phrase.</small></section></header>
-<main><nav id="quick"></nav><div id="status" aria-live="polite"></div><nav id="categories" aria-label="Document categories"></nav><section id="results" hidden></section>
+<p style="display:flex;gap:8px"><input maxlength="260" id="query" type=search aria-label="Search PDF titles and content" placeholder='Search titles and PDF text'><button id=run>Search</button></p>
+<nav><label>Role<select id="role"><option value="">All roles</option><option>RO</option><option>DEO</option><option>ERO</option></select></label><label>Subject<select id="topic"><option value="">All subjects</option></select></label><label>Material<select id="kind"><option value="">All materials</option></select></label><label id="scope">Within<select id="book"><option value="">All documents</option></select></label><button id="reset">Reset</button></nav>
+<small>Search titles and pages together. Use double quotes for an exact phrase.</small></section></header>
+<main><nav id="quick"></nav><div id="tabs" role="tablist" aria-label="Search results"><button id="titles" role="tab" aria-controls="panel">PDF titles</button><button id="content" role="tab" aria-controls="panel">Inside PDFs</button></div><div id="panel" role="tabpanel"><div id="status" aria-live="polite"></div><nav id="categories" aria-label="Document categories"></nav><section id="results" hidden></section>
 <section id="shelf" hidden>
 <div id="view"><b id="heading"></b><nav id="original"></nav>
 <nav id="tools"><select aria-label="Jump to matching page" id="matches"></select><button id="previous">Previous</button><input aria-label="PDF page number" id="number" type="number" min="1"><span id="outof"></span><button id="next">Next</button><button id="backDocs">Back to results</button></nav>
-<small id="libraryInfo">113 PDFs included · Open any document directly</small><nav id="viewmode"><button id="pdfTab">Original PDF</button><button id="textTab">Text</button></nav><div id="pdfTools"><button id="smaller" aria-label="Zoom out">−</button><button id="fit">Fit width</button><button id="larger" aria-label="Zoom in">+</button> <small id="pdfState" role="status"></small></div><div id="paper" tabindex="0" aria-label="Original PDF page"></div><div id="pageText" tabindex="0"></div></div></section><p id="empty" hidden>No matching PDFs. Try fewer words or reset your filters.</p><details><summary>Desk references · direct page links</summary><nav id="desk"></nav></details><details><summary>RO handbook · 20 chapter links</summary><div id="chap"></div></details>
+<small id="libraryInfo">113 PDFs included · Open any document directly</small><nav id="viewmode"><button id="pdfTab">Original PDF</button><button id="textTab">Text</button></nav><div id="pdfTools"><button id="smaller" aria-label="Zoom out">−</button><button id="fit">Fit width</button><button id="larger" aria-label="Zoom in">+</button> <small id="pdfState" role="status"></small></div><div id="paper" tabindex="0" aria-label="Original PDF page"></div><div id="pageText" tabindex="0"></div></div></section><p id="empty" hidden>No matching PDFs. Try fewer words or reset your filters.</p></div><details><summary>Desk references · direct page links</summary><nav id="desk"></nav></details><details><summary>RO handbook · 20 chapter links</summary><div id="chap"></div></details>
 <details><summary>Reading guide · scope and search quality</summary>
 <p>Start with 01–03 for RO duties, 41 for district responsibilities and 43 for the final 72 hours. For nominations compare 45 and 46 with 51 and 113. For electoral rolls start with 111 and 52, then review 56–61. Read 59 with later clarifications 58 and 57.</p>
 <p>For postal voting compare 47, 20 and 21. For counting see chapter 15 and check later directions. Press notes and agent handbooks provide context. For spending, 15 is newer than 108–110.</p>
@@ -119,7 +119,7 @@ function action(label,fn,on=false){let b=el('button',label);b.onclick=fn;b.setAt
 function showPage(n){
  let d=D[current];pg=Math.max(1,Math.min(d.n,Number(n)||1));historyPages.set(current,pg);
  let [,,body,ocr]=pages.get(current+'-'+pg);
- let best=rowMap.get(current+'-'+pg);
+ let best=active==='content'&&rowMap.get(current+'-'+pg);
  if(!focusQuote||!body.includes(focusQuote)){focusQuote=best?.s||'';anchors=[]}
  $('heading').textContent=d.title;$('number').value=pg;$('number').max=d.n;$('outof').textContent='of '+d.n;
  $('previous').disabled=pg===1;$('next').disabled=pg===d.n;$('matches').value=library.get(current).has(pg)?pg:'';
@@ -148,7 +148,7 @@ function closeReader(){
 function readMore(i,p,quote=''){
  current=i;focusQuote=quote;anchors=[];pdfMode=true;zoom=1;
  $('results').hidden=true;$('shelf').hidden=false;
- let matches=[...library.get(i)];
+ let matches=active==='content'?[...(library.get(i)||[])]:[];
  $('matches').replaceChildren(new Option(matches.length?'Matched pages ('+matches.length+')':'All pages',''));
  for(let n of matches)$('matches').add(new Option('p. '+n+' · '+pages.get(i+'-'+n)[2].trim().slice(0,52),n));
  $('matches').disabled=!matches.length;showPage(p);$('view').scrollIntoView({block:'start'})
@@ -183,22 +183,45 @@ function list(){
  }
  if(filtered.length>10){let end=el('nav',''),back=action('Previous',()=>go(-1)),more=action('Next',()=>go(1));back.disabled=prev.disabled;more.disabled=next.disabled;end.append(back,more);box.append(end)}
 }
+let groups={},active='',lastInput='';
+function switchTab(id){
+ if(active)Object.assign(groups[active],{tab,index});
+ active=id;
+ for(let key of ['titles','content']){
+  let button=$(key);
+  button.setAttribute('aria-selected',String(key===id));button.tabIndex=key===id?0:-1;
+  button.replaceChildren(key==='titles'?'PDF titles':'Inside PDFs',el('span',String(groups[key].rows.length)));
+ }
+ $('panel').setAttribute('aria-labelledby',id);
+ ({rows,tab,index,keys,historyPages}=groups[id]);
+ const pagesMode=id==='content';
+ $('status').textContent=pagesMode?rows.length+' matching pages in '+library.size+' PDFs · Category counts show pages':rows.length+' of 113 PDFs';
+ $('empty').textContent=pagesMode?(lastInput?'No matching pages. Try fewer words or reset the filters.':'Enter a search term to find text inside PDFs.'):'No matching titles. Try the Inside PDFs tab or reset the filters.';
+ list()
+}
+for(let id of ['titles','content']){
+ $(id).onclick=()=>switchTab(id);
+ $(id).onkeydown=e=>{
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+  e.preventDefault();let next=e.key==='Home'?'titles':e.key==='End'?'content':id==='titles'?'content':'titles';
+  switchTab(next);$(next).focus()
+ }
+}
 function search(){
- clearTimeout(timer);let raw=$('query').value.trim(),inside=$('mode').value==='text'&&!!norm(raw);
- $('query').placeholder=$('mode').value==='text'?'Search words, forms or "exact phrases"':'Search PDF titles, e.g. Returning Officer';
- $('scope').hidden=$('mode').value!=='text';
+ clearTimeout(timer);let raw=$('query').value.trim(),inside=!!norm(raw);
+ const titles=[],content=[];
  let query=norm(raw.replace(/\.pdf$/i,'')).replace(/\bhand book\b/g,'handbook').replace(/\bcheck list\b/g,'checklist');
- let allowed=new Set();library.clear();rowMap.clear();rows=[];historyPages.clear();index=0;tab='All PDFs';
+ let allowed=new Set();library.clear();rowMap.clear();
  keys=inside?(raw.match(/"[^"]+"|“[^”]+”|[^\s"“”]+/g)||[]).map(canonical).filter(Boolean):[];
  for(let [id,d] of Object.entries(D)){
  let i=+id;
- if(['kind','topic'].some(k=>$(k).value&&$(k).value!==d[k])||$('role').value&&!d.roles.includes($('role').value)||$('mode').value==='text'&&$('book').value&&$('book').value!=i)continue;
- allowed.add(i);if(inside)continue;
+ if(['kind','topic'].some(k=>$(k).value&&$(k).value!==d[k])||$('role').value&&!d.roles.includes($('role').value)||$('book').value&&$('book').value!=i)continue;
+ allowed.add(i);
  let title=norm(d.title),words=title.split(' '),parts=query.split(' ').filter(w=>w&&!['for','of','the','pdf'].includes(w));
  let ok=parts.every(w=>(Object.hasOwn(aliases,w)?words.includes(w)||aliases[w].split(' ').every(t=>words.some(v=>v.startsWith(t))):words.some(v=>v.startsWith(w)))||/^\d+$/.test(w)&&+w===i);
- if(!ok)continue;
+ if(!ok||[...raw.matchAll(/["“]([^"”]+)["”]/g)].some(m=>!title.includes(norm(m[1]))))continue;
  let score=!query?0:(title===query?80:0)+(title.includes(aliases[query]||query)?10:0)+(title.includes('handbook')?2:0)+(bucket(i)==='Archives'?-5:0);
- rows.push({i,score});library.set(i,new Set())
+ titles.push({i,score})
  }
  if(inside&&keys.length){
  pageWords??=R.map(r=>' '+canonical(r[2])+' ');
@@ -206,19 +229,19 @@ function search(){
  R.forEach(([i,p,t],j)=>{
  if(!allowed.has(i)||!keys.every(k=>pageWords[j].includes(' '+k+' ')))return;
  let s=t.match(re)?.[1]||'',score=(pageWords[j].includes(' '+keys.join(' ')+' ')?5:0)+(/nirvachan sadan/i.test(t.slice(0,180))?2:0)-(/contents/i.test(t.slice(0,150))?5:0);
- rows.push({i,p,s,score});rowMap.set(i+'-'+p,{s});if(!library.has(i))library.set(i,new Set());library.get(i).add(p)
+ content.push({i,p,s,score});rowMap.set(i+'-'+p,{s});if(!library.has(i))library.set(i,new Set());library.get(i).add(p)
  })
  }
- rows.sort((a,b)=>b.score-a.score);
- $('status').textContent=inside?rows.length+' matching pages in '+library.size+' PDFs · Category counts show pages':rows.length+' of 113 PDFs';
- $('empty').textContent=inside?'No matching pages. Try fewer words or reset your filters.':'No matching titles. Try Search inside PDFs or reset your filters.';
- list()
+ const make=(items,terms)=>({rows:items.sort((a,b)=>b.score-a.score),keys:terms,index:0,tab:'All PDFs',historyPages:new Map()});
+ groups={titles:make(titles,[]),content:make(content,keys)};
+ const next=lastInput===raw&&active&&groups[active].rows.length?active:titles.length||!content.length?'titles':'content';
+ lastInput=raw;active='';switchTab(next)
 }
 $('backDocs').onclick=()=>{closeReader();$('results').scrollIntoView()};
-for(let id of ['mode','role','topic','kind','book'])$(id).onchange=search;
+for(let id of ['role','topic','kind','book'])$(id).onchange=search;
 $('query').oninput=()=>{clearTimeout(timer);timer=setTimeout(search,150)};
 $('run').onclick=search;$('query').onkeydown=e=>{if(e.key==='Enter')search()};
-$('reset').onclick=()=>{for(let id of ['role','topic','kind','book','query'])$(id).value='';$('mode').value='titles';search()};
+$('reset').onclick=()=>{for(let id of ['role','topic','kind','book','query'])$(id).value='';active='';search()};
 for(let t of ['Returning Officer','Presiding Officer','DEO','EVM','RPA'])$('quick').append(action(t,()=>{$('reset').onclick();$('query').value=t;search()}));
 search()
 
