@@ -2,20 +2,22 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#193546;font:16px/1.52 system-ui}main,header>section{max-width:1080px;margin:auto;padding:22px}header{background:#123649;color:white;border-top:5px solid #eea553}h1{font:38px Georgia;margin:8px 0}small,label{font-size:13px}label{display:block;flex:1}input,select,button{background:white;border:1px solid #bdcacb;border-radius:6px;padding:10px;color:#143b47;font:inherit;max-width:100%}input,select{width:100%}input{padding:15px;font-size:17px}button{cursor:pointer}button:hover{background:#fff1d9}nav{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0}select{display:block;margin-top:5px}a{color:#00665d;text-decoration-thickness:1px;text-underline-offset:3px}article,details{background:white;padding:16px 20px;margin:10px 0;border:1px solid #dbe1dc;border-radius:8px}summary{cursor:pointer;font-weight:600}article small{display:block;color:#536573;margin:5px 0}article b{font-size:18px}mark{background:#ffe6ac}p{margin:8px 0}#chap{columns:2}#chap a{display:block;padding:4px}#stats{color:#ffd399}h2{font-size:19px} @media(max-width:670px){label{flex:1 0 45%}#chap{columns:1}main{padding:12px}}
 #run{background:#ffc46b;font-weight:700}#quick button{font-size:14px}#query{min-width:0}.direct{background:#eefaf6;border:1px solid #70aca2!important}.direct p{font-size:18px;line-height:1.6}.direct h2{font-size:24px;margin:6px 0}.direct small{font-size:14px}.direct b{font-size:16px}summary{font-size:16px}label{font-size:14px} #query{min-width:0}.proof{background:white;border-left:4px solid #cc8414;margin:16px 0;padding:16px}.proof mark{background:#ffe188;color:#16293a;font-weight:650;padding:2px 0}.proof button{display:block;margin-top:12px;font-size:14px}.proof span{color:#52616a}.proof p{overflow-wrap:anywhere}[hidden]{display:none!important}#categories{scroll-margin-top:8px;gap:6px}#categories button,#tools button{padding:8px 10px;font-size:14px}#categories button[aria-pressed=true],#shelf{display:grid;grid-template-columns:31% minmax(0,1fr);background:white;border:1px solid #c8d7d4;border-radius:10px;overflow:hidden;margin-bottom:18px}#files,#pageText{position:relative;overflow:auto;overscroll-behavior:contain}#files{max-height:62vh;background:#f7faf9;border-right:1px solid #cededc}#files button{border:0;border-bottom:1px solid #dce5e3;text-align:left;width:100%;border-radius:0;padding:14px;font-weight:550}#files button[aria-pressed=true]{background:#d8efea;box-shadow:inset 4px 0 #007569}#files small{display:block;margin-top:6px;color:#465d68;font-weight:400}#view{padding:16px;min-width:0;scroll-margin:8px}#heading{font-size:18px}#tools,#original{gap:6px;align-items:center;margin:6px 0 10px}#tools input{width:68px;padding:8px}#tools select{width:auto;max-width:190px;font-size:14px;padding:9px}#pageText{height:40vh;border-top:1px solid #dce5e3;padding:12px 8px 18px 0;line-height:1.8;overflow-wrap:anywhere}#status{font-size:14px;color:#44616f}button:disabled{opacity:.5;cursor:default}#backDocs{display:none}@media(max-width:720px){#shelf{display:block}#files{max-height:23vh}#backDocs{display:inline-block}#pageText{height:46vh}#view{padding:12px}#categories button{font-size:14px}} #paper{height:66vh;overflow:auto;background:#dce4e7;position:relative;overscroll-behavior:contain;padding:4px}#paper .sheet{background:white;position:relative;margin:auto;box-shadow:0 1px 6px #203f4f33}#paper span{position:absolute;background:#ffda30c9;mix-blend-mode:multiply;pointer-events:none}#viewmode button,#pdfTools button{padding:6px 10px;font-size:14px}#viewmode button[aria-pressed=true]{background:#00665d;color:white}#viewmode{margin:5px 0}#pdfTools{margin:7px 0}#files{max-height:84vh}#shelf.wide{grid-template-columns:minmax(0,1fr)}#shelf.wide #files{display:none}.wide #paper{height:78vh}#view{padding:12px}#viewmode #wide{margin-left:auto}@media(max-width:720px){#files{max-height:20vh}#paper{height:60vh}} #original .save{background:#00695f;color:white;padding:9px 14px;border-radius:8px;text-decoration:none;font-weight:650}
-@media(max-width:720px){main,header>section{padding:12px}select,input{font-size:16px}#view{padding:8px}#paper{height:65svh}#original a,summary,article,#heading{overflow-wrap:anywhere}button,select{min-height:42px}#tools,#original{flex-wrap:wrap}#matches{max-width:100%}}#results article{background:white;border:1px solid #ccd9dc;padding:16px;border-radius:10px;margin:10px 0;overflow-wrap:anywhere}#results h3{margin:4px 0;font-size:17px}#results p{margin:9px 0}#results nav{justify-content:space-between}#results button{background:#12665f;color:white}#status{overflow-wrap:anywhere}#quick{max-height:90px;overflow:auto}#quick button{flex-shrink:0}#categories{position:relative;display:flex;flex-wrap:nowrap;overflow:auto;padding-bottom:8px}#categories button{white-space:nowrap;flex-shrink:0}#results mark{background:#fff0aa}[hidden]{display:none!important}#shelf{display:block}#results article{display:flex;align-items:center;justify-content:space-between;gap:16px}#results .buttons{display:flex;gap:8px;flex-shrink:0;align-items:center}#results .save,#results .buttons button{display:inline-block;background:#00695f;color:white;border:1px solid #00695f;padding:10px 14px;border-radius:8px;text-decoration:none;font:600 15px/1.45 system-ui;text-align:center}#results .buttons button{background:white;color:#00695f}#results .buttons>*:hover{background:#123649;color:white}#results button:disabled{opacity:.4}#results h3{margin-bottom:0}#quick{max-height:none}#quick button{flex-shrink:1}#status{scroll-margin-top:16px}@media(max-width:720px){#results article{align-items:stretch;flex-direction:column;gap:12px}#results .buttons>*{flex:1;padding:10px 5px}#query{font-size:16px}} #tabs{display:grid;grid-template-columns:1fr 1fr;margin:18px 0 10px;border-bottom:2px solid #bacdc9}#tabs button{background:none;border:0;border-radius:8px 8px 0 0;font-size:16px;font-weight:650;padding:12px 4px;color:#365765}#tabs button[aria-selected=true]{background:#0b5656;color:white}#tabs span{display:inline-block;border-radius:15px;padding:2px 7px;background:#e0eeea;color:#0d4f4a;font-size:13px;margin-left:5px}#tabs button:focus-visible{outline:3px solid #eea553}#scope{min-width:0;max-width:100%}#book{max-width:100%}@media(max-width:480px){#tabs button{font-size:14px}#tabs span{margin-left:3px}} </style>
+@media(max-width:720px){main,header>section{padding:12px}select,input{font-size:16px}#view{padding:8px}#paper{height:65svh}#original a,summary,article,#heading{overflow-wrap:anywhere}button,select{min-height:42px}#tools,#original{flex-wrap:wrap}#matches{max-width:100%}}#results article{background:white;border:1px solid #ccd9dc;padding:16px;border-radius:10px;margin:10px 0;overflow-wrap:anywhere}#results h3{margin:4px 0;font-size:17px}#results p{margin:9px 0}#results nav{justify-content:space-between}#results button{background:#12665f;color:white}#status{overflow-wrap:anywhere}#quick{max-height:90px;overflow:auto}#quick button{flex-shrink:0}#categories{position:relative;display:flex;flex-wrap:nowrap;overflow:auto;padding-bottom:8px}#categories button{white-space:nowrap;flex-shrink:0}#results mark{background:#fff0aa}[hidden]{display:none!important}#shelf{display:block}#results article{display:flex;align-items:center;justify-content:space-between;gap:16px}#results .buttons{display:flex;gap:8px;flex-shrink:0;align-items:center}#results .save,#results .buttons button{display:inline-block;background:#00695f;color:white;border:1px solid #00695f;padding:10px 14px;border-radius:8px;text-decoration:none;font:600 15px/1.45 system-ui;text-align:center}#results .buttons button{background:white;color:#00695f}#results .buttons>*:hover{background:#123649;color:white}#results button:disabled{opacity:.4}#results h3{margin-bottom:0}#quick{max-height:none}#quick button{flex-shrink:1}#status{scroll-margin-top:16px}@media(max-width:720px){#results article{align-items:stretch;flex-direction:column;gap:12px}#results .buttons>*{flex:1;padding:10px 5px}#query{font-size:16px}} #tabs{display:grid;grid-template-columns:1fr 1fr;margin:18px 0 10px;border-bottom:2px solid #bacdc9}#tabs button{background:none;border:0;border-radius:8px 8px 0 0;font-size:16px;font-weight:650;padding:12px 4px;color:#365765}#tabs button[aria-selected=true]{background:#0b5656;color:white}#tabs span{display:inline-block;border-radius:15px;padding:2px 7px;background:#e0eeea;color:#0d4f4a;font-size:13px;margin-left:5px}#tabs button:focus-visible{outline:3px solid #eea553}#scope{min-width:0;max-width:100%}#book{max-width:100%}@media(max-width:480px){#tabs button{font-size:14px}#tabs span{margin-left:3px}} #findForm,#hitBar,#hitControls{display:flex;gap:7px;align-items:center}#findForm{margin:14px 0 9px}#find{flex:1;min-width:0;width:0;border:1px solid #8da8a3;padding:11px;font-size:16px}#findForm button:first-of-type{background:#00695f;color:white}#hitBar{flex-wrap:wrap;justify-content:space-between;font-size:14px;margin:8px 0;color:#00695f}#hitControls button{font-size:13px;padding:6px 9px}#pageHits{max-height:clamp(160px,29vh,340px);overflow:auto;border:1px solid #bfd3cf;border-radius:9px;margin:8px 0 14px;scrollbar-gutter:stable}#pageHits button{display:block;width:100%;padding:11px 14px;text-align:left;border:0;border-bottom:1px solid #d9e6e4;border-radius:0;line-height:1.55;font-size:14px;background:white;color:#1c3746;overflow-wrap:anywhere}#pageHits b{display:block;color:#04675e}#pageHits button:hover,#pageHits button[aria-current=true]{background:#e2f4ef;box-shadow:inset 4px 0 #00695f}#pageHits mark,#pageText mark{background:#ffdf72;color:#142933}#results .total{display:inline-block;margin-top:8px;color:#00564e;background:#dff2ec;padding:4px 10px;border-radius:6px;font-size:14px}#results article{cursor:pointer}#results article:hover{border-color:#548d84}#tools{scroll-margin-top:12px}#view #backDocs{font-weight:650}#results article>div:first-child{min-width:0}#hitControls{flex-wrap:wrap}</style>
 <header><section><small>INDIA &nbsp; / &nbsp; ELECTION REFERENCE LIBRARY</small><h1>Election desk</h1><div id="stats">Loading the search index…</div>
 <p style="display:flex;gap:8px"><input maxlength="260" id="query" type=search aria-label="Search PDF titles and content" placeholder='Search titles and PDF text'><button id=run>Search</button></p>
-<nav><label>Role<select id="role"><option value="">All roles</option><option>RO</option><option>DEO</option><option>ERO</option></select></label><label>Subject<select id="topic"><option value="">All subjects</option></select></label><label>Material<select id="kind"><option value="">All materials</option></select></label><label id="scope">Within<select id="book"><option value="">All documents</option></select></label><button id="reset">Reset</button></nav>
-<small>Search titles and pages together. Use double quotes for an exact phrase.</small></section></header>
+<nav><label>Role<select id="role"><option value="">All roles</option><option>RO</option><option>DEO</option><option>ERO</option></select></label><label>Material<select id="kind"><option value="">All materials</option></select></label><label id="scope">Within<select id="book"><option value="">All documents</option></select></label><button id="reset">Reset</button></nav>
+<small>Search titles and pages together. Use double quotes to match a phrase. Otherwise each matching word is counted on pages containing all terms.</small></section></header>
 <main><nav id="quick"></nav><div id="tabs" role="tablist" aria-label="Search results"><button id="titles" role="tab" aria-controls="panel">PDF titles</button><button id="content" role="tab" aria-controls="panel">Inside PDFs</button></div><div id="panel" role="tabpanel"><div id="status" aria-live="polite"></div><nav id="categories" aria-label="Document categories"></nav><section id="results" hidden></section>
 <section id="shelf" hidden>
 <div id="view"><b id="heading"></b><nav id="original"></nav>
-<nav id="tools"><select aria-label="Jump to matching page" id="matches"></select><button id="previous">Previous</button><input aria-label="PDF page number" id="number" type="number" min="1"><span id="outof"></span><button id="next">Next</button><button id="backDocs">Back to results</button></nav>
-<small id="libraryInfo">113 PDFs included · Open any document directly</small><nav id="viewmode"><button id="pdfTab">Original PDF</button><button id="textTab">Text</button></nav><div id="pdfTools"><button id="smaller" aria-label="Zoom out">−</button><button id="fit">Fit width</button><button id="larger" aria-label="Zoom in">+</button> <small id="pdfState" role="status"></small></div><div id="paper" tabindex="0" aria-label="Original PDF page"></div><div id="pageText" tabindex="0"></div></div></section><p id="empty" hidden>No matching PDFs. Try fewer words or reset your filters.</p></div><details><summary>Desk references · direct page links</summary><nav id="desk"></nav></details><details><summary>RO handbook · 20 chapter links</summary><div id="chap"></div></details>
+<form id="findForm"><input type="search" aria-label="Find in this PDF" id="find" maxlength="260" placeholder="Find in this PDF"><button>Find</button><button type="button" id="clearFind">Clear</button></form>
+<div id="hitBar"><b id="hitCount" role="status"></b><div id="hitControls"><button id="prevHit">Previous match page</button><button id="nextHit">Next match page</button></div></div>
+<div id="pageHits" aria-label="Matching pages"></div><nav id="tools"><button id="previous">Previous</button><input aria-label="PDF page number" id="number" type="number" min="1"><span id="outof"></span><button id="next">Next</button><button id="backDocs">Back to results</button></nav>
+<small id="libraryInfo">Matches count highlighted terms. Use quotes to count a whole phrase.</small><nav id="viewmode"><button id="pdfTab">Original PDF</button><button id="textTab">Text</button></nav><div id="pdfTools"><button id="smaller" aria-label="Zoom out">−</button><button id="fit">Fit width</button><button id="larger" aria-label="Zoom in">+</button> <small id="pdfState" role="status"></small></div><div id="paper" tabindex="0" aria-label="Original PDF page"></div><div id="pageText" tabindex="0"></div></div></section><p id="empty" hidden>No matching PDFs. Try fewer words or reset your filters.</p></div><details><summary>Desk references · direct page links</summary><nav id="desk"></nav></details><details><summary>RO handbook · 20 chapter links</summary><div id="chap"></div></details>
 <details><summary>Reading guide · scope and search quality</summary>
 <p>Start with 01–03 for RO duties, 41 for district responsibilities and 43 for the final 72 hours. For nominations compare 45 and 46 with 51 and 113. For electoral rolls start with 111 and 52, then review 56–61. Read 59 with later clarifications 58 and 57.</p>
 <p>For postal voting compare 47, 20 and 21. For counting see chapter 15 and check later directions. Press notes and agent handbooks provide context. For spending, 15 is newer than 108–110.</p>
-<p>Role and topic labels are suggested starting points. Check dates, amendments and jurisdiction in the source. This collection does not establish which directions remain in force. PDF page counts include covers. Scans, tables, Hindi text and unusual fonts can yield incomplete matches. Verify OCR hits visually.</p><p id="quality"></p></details>
+<p>Role and material labels are suggested starting points. Check dates, amendments and jurisdiction in the source. This collection does not establish which directions remain in force. PDF page counts include covers. Scans, tables, Hindi text and unusual fonts can yield incomplete matches. Verify OCR hits visually.</p><p id="quality"></p></details>
 </main>
 <script>
 async function unzip(r){
@@ -30,27 +32,48 @@ const norm=s=>s.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu,' ').trim();
 function link(i,p,text,web=false){let d=D[i],a=el('a',text);a.href='./pdf/'+i+'.pdf'+'#page='+p;a.target='_blank';return a}
 $('stats').textContent='113 PDFs   ·   9,314 pages   ·   '+(local?'Local PDF links':'PDFs available directly');
 $('quality').textContent=docs.reduce((s,d)=>s+d.ocr,0)+' pages supplemented with OCR. '+docs.reduce((s,d)=>s+d.thin,0)+' pages have fewer than 35 characters, including blank pages. Search covers the extracted text only.';
-for(let k of ['topic','kind'])for(let v of [...new Set(docs.map(d=>d[k]))].sort())$(k).add(new Option(v,v));
+for(let k of ['kind'])for(let v of [...new Set(docs.map(d=>d[k]))].sort())$(k).add(new Option(v,v));
 for(let i in D)$('book').add(new Option(i+' · '+D[i].title,i));
 for(let [i,p,t] of [[2,1,'RO checklist'],[41,5,'DEO contents'],[43,5,'Last 72 hours'],[111,4,'RPA 1950'],[51,1,'RPA 1951'],[52,1,'Elector rules 1960'],[113,108,'Conduct rules 1961'],[50,2,'Symbols amendment']])$('desk').append(link(i,p,t));
 let chapters='Introduction|Polling stations|Polling personnel|Materials|Nomination|Scrutiny|Withdrawal|Symbols|Uncontested election|Poll arrangements|Postal and EVM ballots|Commissioning|The poll|Simultaneous elections|Counting|Results|Deposits|Expenditure|Miscellaneous|Annexures'.split('|');
 [1,8,22,39,41,67,74,77,81,82,96,128,141,189,196,225,228,230,254,261].forEach((p,j)=>$('chap').append(link(1,p+16,(j+1)+'. '+chapters[j]+' · p. '+(p+16))));
 let keys=[],timer;
-let pdfMode=true,viewerSeq=0,loadedID,loaded,zoom=1,anchors=[],engine,scans;
+let pdfMode=true,viewerSeq=0,loadedID,loaded,zoom=1,engine,scans;
 const cleanPDF=s=>s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}\p{M}]/gu,'');
-function ranges(items,targets,quote){
- let str='',spans=[];
- for(let item of items){let t=cleanPDF(item.str);if(!t)continue;spans.push([str.length,str.length+t.length,item]);str+=t}
- let found=[],needle=cleanPDF(quote),base=needle?str.indexOf(needle):-1;
- function add(q,start=0,limit=str.length,all=false){
-  let t=cleanPDF(q);if(!t)return;
-  let j=str.indexOf(t,start);
-  while(j>=0&&j+t.length<=limit&&found.length<150){found.push([j,j+t.length]);if(!all)return;j=str.indexOf(t,j+t.length)}
+function ranges(items,spans,body){
+ if(!spans.length)return [];
+ let str='',parts=[],found=[];
+ for(let item of items){let t=cleanPDF(item.str);if(!t)continue;parts.push([str.length,str.length+t.length,item]);str+=t}
+ const whole=cleanPDF(body),offset=str.indexOf(whole);
+ let prev=0,cursor=0;
+ for(let [a,b] of spans){
+ let token=cleanPDF(body.slice(a,b));if(!token)continue;
+ cursor+=cleanPDF(body.slice(prev,a)).length;prev=b;
+ let start=offset+cursor;
+ if(offset<0){
+ let left=cleanPDF(body.slice(Math.max(0,a-36),a)),right=cleanPDF(body.slice(b,b+36)),ctx=left+token+right;
+ let at=str.indexOf(ctx);
+ if(at>=0)start=at+left.length;
+
+ else start=-1
  }
- for(let q of targets){if(base>=0)add(q,base,base+needle.length);else if(needle){if(str.indexOf(cleanPDF(q))===str.lastIndexOf(cleanPDF(q)))add(q)}else add(q,0,str.length,true)}
- if(!found.length&&base>=0)add(needle);
+ if(start>=0)found.push([start,start+token.length]);cursor+=token.length
+ }
+ if(offset<0){
+ const raw=items.map(it=>it.str).join(' ').normalize('NFKC');
+ const terms=[...new Set(spans.map(([a,b])=>norm(body.slice(a,b).normalize('NFKC'))).filter(Boolean))];
+ const gap='[^\\p{L}\\p{N}\\p{M}]';
+ const re=new RegExp('(?<![\\p{L}\\p{N}\\p{M}])(?:'+terms.sort((a,b)=>b.length-a.length).map(w=>w.split(' ').join(gap+'+')).join('|')+')(?![\\p{L}\\p{N}\\p{M}])','giu');
+ let last=0,pos=0;
+ for(let m of raw.matchAll(re)){
+ pos+=cleanPDF(raw.slice(last,m.index)).length;
+ let end=pos+cleanPDF(m[0]).length;
+ if(!found.some(([a,b])=>a===pos&&b===end))found.push([pos,end]);
+ pos=end;last=m.index+m[0].length
+ }
+ }
  let rects=[];
- for(let [a,b,item] of spans)for(let [lo,hi] of found)if(a<hi&&b>lo)rects.push([item,Math.max(0,lo-a),Math.min(b-a,hi-a),b-a]);
+ for(let [a,b,item] of parts)for(let [lo,hi] of found)if(a<hi&&b>lo)rects.push([item,Math.max(0,lo-a),Math.min(b-a,hi-a),b-a]);
  return rects
 }
 async function engineLoad(){
@@ -68,7 +91,7 @@ function switchMode(on){
  if(on)paintPDF();else {viewerSeq++;let m=$('pageText').querySelector('mark');if(m)$('pageText').scrollTop=Math.max(0,m.offsetTop-55)}
 }
 async function paintPDF(){
- const seq=++viewerSeq,i=current,n=pg,wrap=$('paper'),state=$('pdfState'),q=pages.get(i+'-'+n)?.[2].includes(focusQuote)?focusQuote:'',targets=q?(anchors.length?anchors:[q]):keys.filter(x=>x.length>1&&!ignore.has(x));
+ const seq=++viewerSeq,i=current,n=pg,wrap=$('paper'),state=$('pdfState'),body=pages.get(i+'-'+n)?.[2]||'',targets=readerHits.find(h=>h.p===n)?.spans||[];
  if(!pdfMode||!i||$('shelf').hidden)return;
  wrap.replaceChildren();state.textContent='Loading PDF page '+n+'…';
  try{
@@ -81,9 +104,9 @@ async function paintPDF(){
  sheet.className='sheet';sheet.style.width=v.width+'px';sheet.style.height=v.height+'px';canvas.width=Math.ceil(v.width*ratio);canvas.height=Math.ceil(v.height*ratio);canvas.style.width='100%';canvas.style.height='100%';sheet.append(canvas);
  let [,tc]=await Promise.all([page.render({canvasContext:ctx,viewport:v,transform:[ratio,0,0,ratio,0,0]}).promise,page.getTextContent()]);
  if(seq!==viewerSeq)return;
- let rects=ranges(tc.items.filter(t=>t.str),targets,q),ocr=false;
+ let rects=targets.length?ranges(tc.items.filter(t=>t.str),targets,body):[],ocr=false;
  if(targets.length&&!rects.length){
- let table=await(scans??=fetch('./ocr.dat').then(unzip).then(r=>r.json()));let lines=table[i+'-'+n]||[];rects=ranges(lines,targets,q);ocr=!!rects.length
+ let table=await(scans??=fetch('./ocr.dat').then(unzip).then(r=>r.json()));let lines=table[i+'-'+n]||[];rects=ranges(lines,targets,body);ocr=!!rects.length
  }
  if(seq!==viewerSeq)return;
  let top=Infinity,left=Infinity;
@@ -103,7 +126,7 @@ async function paintPDF(){
  let hi=el('span','');Object.assign(hi.style,{left:x+w*from+'px',top:y+'px',width:Math.max(1,w*(to-from))+'px',height:h*1.07+'px'});sheet.append(hi);if(y<top){top=y;left=x+w*from}
  }
  wrap.replaceChildren(sheet);wrap.scrollTop=isFinite(top)?Math.max(0,top-wrap.clientHeight*.27):0;wrap.scrollLeft=isFinite(left)?Math.max(0,left-50):0;
- state.textContent='PDF '+n+' / '+doc.numPages+(isFinite(top)?ocr?' · Approximate OCR highlight':q?' · Passage highlighted':' · Search terms highlighted':targets.length?' · No reliable match on this page':'');
+ state.textContent='PDF '+n+' / '+doc.numPages+(isFinite(top)?ocr?' · Approximate OCR highlight':' · Search terms highlighted':targets.length?' · No reliable match on this page':'');
  }catch(e){if(seq!==viewerSeq)return;loadedID=null;state.textContent='PDF unavailable · '+String(e.message||e).slice(0,180);wrap.replaceChildren(el('p','Could not load this page. Retry or read the indexed text.'),action('Read text',()=>switchMode(false)),action('Retry',()=>{engine=null;scans=null;paintPDF()}))}
 }
 $('pdfTab').onclick=()=>switchMode(true);$('textTab').onclick=()=>switchMode(false);
@@ -119,39 +142,88 @@ function action(label,fn,on=false){let b=el('button',label);b.onclick=fn;b.setAt
 function showPage(n){
  let d=D[current];pg=Math.max(1,Math.min(d.n,Number(n)||1));historyPages.set(current,pg);
  let [,,body,ocr]=pages.get(current+'-'+pg);
- let best=active==='content'&&rowMap.get(current+'-'+pg);
- if(!focusQuote||!body.includes(focusQuote)){focusQuote=best?.s||'';anchors=[]}
+ let best=readerHits.find(h=>h.p===pg),box=$('pageHits');
+ for(let b of box.children){
+ let match=+b.dataset.page===pg;b.setAttribute('aria-current',String(match));
+ if(match){let dy=b.getBoundingClientRect().top-box.getBoundingClientRect().top;if(dy<0||dy+b.offsetHeight>box.clientHeight)box.scrollTop+=dy-1}
+ }
+ $('prevHit').disabled=$('nextHit').disabled=readerHits.length===1&&!!best;
  $('heading').textContent=d.title;$('number').value=pg;$('number').max=d.n;$('outof').textContent='of '+d.n;
- $('previous').disabled=pg===1;$('next').disabled=pg===d.n;$('matches').value=library.get(current).has(pg)?pg:'';
+ $('previous').disabled=pg===1;$('next').disabled=pg===d.n;
  $('original').replaceChildren(downloadPDF(current),link(current,pg,'Open in new tab · p. '+pg,true),el('small',([17, 39, 54, 71, 73, 98, 100, 109].includes(current)?'':'')+(ocr?'OCR · Verify against the original':'Indexed text')));
- switchMode(pdfMode);let out=$('pageText');out.replaceChildren();out.scrollTop=0;
- if(!body.trim()){out.textContent='This page has no readable text. Select Original PDF to view the scan or illustration.';return}
- let at=focusQuote?body.indexOf(focusQuote):-1;
- if(at>=0)out.append(body.slice(0,at),el('mark',focusQuote),body.slice(at+focusQuote.length));
- else if(keys.length){
- let re=new RegExp('(?<![\\p{L}\\p{N}])('+keys.filter(Boolean).sort((a,b)=>b.length-a.length).map(k=>k.split(' ').join('[^\\p{L}\\p{N}]+')).join('|')+')(?![\\p{L}\\p{N}])','igu');
- body.split(re).forEach((v,j)=>out.append(j%2?el('mark',v):v))
- }else out.textContent=body;
- let first=out.querySelector('mark');if(first)out.scrollTop=Math.max(0,first.offsetTop-65)
+ let out=$('pageText');out.replaceChildren();out.scrollTop=0;
+ if(!body.trim())out.textContent='No indexed text on this page. Select Original PDF to view the scan.';
+ else markedText(out,body,best?.spans||[]);
+ switchMode(pdfMode)
 }
-$('matches').onchange=e=>{if(e.target.value)showPage(+e.target.value)};
 $('number').onchange=e=>showPage(Math.round(+e.target.value));$('number').onkeydown=e=>{if(e.key==='Enter')e.target.blur()};
 $('previous').onclick=()=>showPage(pg-1);$('next').onclick=()=>showPage(pg+1);
-let library=new Map(),current=0,pg=1,focusQuote='',historyPages=new Map(),tab='All PDFs',index=0,rows=[],pageWords;
-const rowMap=new Map(),ignore=new Set();
+let library=new Map(),current=0,pg=1,historyPages=new Map(),tab='All PDFs',index=0,rows=[],pageWords;
+
 const canonical=s=>norm(s.normalize('NFKC')).replace(/\b(form|rule|section)\s*(\d+)\s+([a-z])\b/g,'$1 $2$3').replace(/\b(form|section|rule)(\d)/g,'$1 $2');
 const aliases={ro:'returning officer',deo:'district election officer',ceo:'chief electoral officer',ero:'electoral registration officer',evm:'electronic voting machine',rpa:'representation people',mcc:'model code conduct'};
 const sizes={"1": "7.8 MB", "2": "2.9 MB", "3": "1.8 MB", "4": "20.5 MB", "5": "717 KB", "6": "655 KB", "7": "1.3 MB", "8": "921 KB", "9": "1.2 MB", "10": "690 KB", "11": "2.7 MB", "12": "2.0 MB", "13": "607 KB", "14": "2.5 MB", "15": "7.9 MB", "16": "3.7 MB", "17": "65.0 MB", "18": "1.8 MB", "19": "4.5 MB", "20": "234 KB", "21": "174 KB", "22": "780 KB", "23": "159 KB", "24": "642 KB", "25": "181 KB", "26": "1.1 MB", "27": "2.8 MB", "28": "978 KB", "29": "672 KB", "30": "8.4 MB", "31": "1.8 MB", "32": "1.6 MB", "33": "20 KB", "34": "139 KB", "35": "131 KB", "36": "158 KB", "37": "1.3 MB", "38": "1.3 MB", "39": "60.1 MB", "40": "4.2 MB", "41": "1016 KB", "42": "803 KB", "43": "942 KB", "44": "918 KB", "45": "1.4 MB", "46": "924 KB", "47": "2.1 MB", "48": "1.4 MB", "49": "1.3 MB", "50": "2.5 MB", "51": "839 KB", "52": "1.6 MB", "53": "616 KB", "54": "10.2 MB", "55": "5.3 MB", "56": "478 KB", "57": "841 KB", "58": "682 KB", "59": "964 KB", "60": "281 KB", "61": "132 KB", "62": "692 KB", "63": "693 KB", "64": "565 KB", "65": "278 KB", "66": "159 KB", "67": "36 KB", "68": "514 KB", "69": "8.5 MB", "70": "8.6 MB", "71": "9.3 MB", "72": "1.2 MB", "73": "13.3 MB", "74": "818 KB", "75": "153 KB", "76": "165 KB", "77": "129 KB", "78": "147 KB", "79": "121 KB", "80": "132 KB", "81": "134 KB", "82": "180 KB", "83": "158 KB", "84": "132 KB", "85": "122 KB", "86": "124 KB", "87": "105 KB", "88": "135 KB", "89": "109 KB", "90": "2.5 MB", "91": "3.5 MB", "92": "371 KB", "93": "1.3 MB", "94": "816 KB", "95": "1.8 MB", "96": "1.0 MB", "97": "516 KB", "98": "7.3 MB", "99": "4.7 MB", "100": "11.6 MB", "101": "812 KB", "102": "92 KB", "103": "496 KB", "104": "4.2 MB", "105": "2.0 MB", "106": "3.4 MB", "107": "3.7 MB", "108": "7.5 MB", "109": "9.6 MB", "110": "2.6 MB", "111": "162 KB", "112": "1.6 MB", "113": "1.9 MB"};
 function closeReader(){
- viewerSeq++;$('shelf').hidden=true;$('results').hidden=false;$('paper').replaceChildren();current=0
+ clearTimeout(readerTimer);viewerSeq++;$('shelf').hidden=true;$('results').hidden=false;$('paper').replaceChildren();current=0
 }
-function readMore(i,p,quote=''){
- current=i;focusQuote=quote;anchors=[];pdfMode=true;zoom=1;
+let readerHits=[],readerTimer,returnY=0;
+function parseSearch(raw){
+ let terms=[...new Set((raw.match(/"[^"]+"|“[^”]+”|[^\s"“”]+/g)||[]).map(canonical).filter(Boolean))];
+ const gap='[^\\p{L}\\p{N}\\p{M}]';
+ const patterns=terms.map(w=>w.split(' ').join(gap+'+').replace(/^(form|section|rule)(?=\d)/,'$1'+gap+'*').replace(/(\d)([a-z]+)$/i,'$1'+gap+'*$2'));
+ const regex=new RegExp('(?<![\\p{L}\\p{N}\\p{M}])(?:'+patterns.slice().sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}\\p{N}\\p{M}])','giu');
+ return {terms,regex}
+}
+function scan(i,p,text,query,normal){
+ if(!query.terms.length||!query.terms.every(k=>normal.includes(' '+k+' ')))return;
+ let spans=[];
+ for(let m of text.matchAll(query.regex))spans.push([m.index,m.index+m[0].length]);
+ if(!spans.length)return;
+ return {i,p,spans,score:(normal.includes(' '+query.terms.join(' ')+' ')?5:0)+(/nirvachan sadan/i.test(text.slice(0,180))?2:0)-(/contents/i.test(text.slice(0,150))?5:0)}
+}
+function markedText(node,text,spans,short=false){
+ let a=short?Math.max(0,spans[0][0]-55):0,end=short?Math.min(text.length,spans[0][1]+95):text.length;
+ if(a)node.append('…');
+ for(let [l,r] of spans){
+ if(l>=end)break;
+ node.append(text.slice(a,l),el('mark',text.slice(l,r)));a=r
+ }
+ node.append(text.slice(a,end)+(end<text.length?'…':''))
+}
+function counts(hits){
+ let n=hits.reduce((v,h)=>v+h.spans.length,0);
+ return n+(n===1?' match':' matches')+' on '+hits.length+(hits.length===1?' page':' pages')
+}
+function readerSearch(page,initial=false){
+ clearTimeout(readerTimer);if(!current)return;
+ const raw=$('find').value.trim(),q=parseSearch(raw);
+ readerHits=[];
+ if(initial&&active==='content')readerHits=library.get(current).hits;
+ else if(q.terms.length)for(let p=1;p<=D[current].n;p++){
+ let t=pages.get(current+'-'+p)[2],h=scan(current,p,t,q,' '+canonical(t)+' ');if(h)readerHits.push(h)
+ }
+ const box=$('pageHits');box.replaceChildren();
+ $('hitCount').textContent=readerHits.length?counts(readerHits):raw?'No matches in this PDF':'Search only this document';
+ $('hitControls').hidden=!readerHits.length;$('clearFind').hidden=!raw;
+ for(let h of readerHits){
+ let b=el('button',''),t=pages.get(current+'-'+h.p)[2];
+ b.dataset.page=h.p;b.append(el('b','Page '+h.p+' · '+h.spans.length+(h.spans.length===1?' match':' matches')));
+ markedText(b,t,h.spans,true);b.onclick=()=>{showPage(h.p);$('tools').scrollIntoView({block:'start'})};box.append(b)
+ }
+ box.hidden=!readerHits.length;box.scrollTop=0;
+ let chosen=readerHits.some(h=>h.p===page)?page:readerHits[0]?.p||page;
+ showPage(chosen)
+}
+$('find').oninput=()=>{clearTimeout(readerTimer);readerTimer=setTimeout(()=>readerSearch(pg),220)};
+$('findForm').onsubmit=e=>{e.preventDefault();readerSearch(pg)};
+$('clearFind').onclick=()=>{$('find').value='';readerSearch(pg);$('find').focus()};
+$('prevHit').onclick=()=>showPage([...readerHits].reverse().find(h=>h.p<pg)?.p||readerHits.at(-1).p);
+$('nextHit').onclick=()=>showPage(readerHits.find(h=>h.p>pg)?.p||readerHits[0].p);
+function readMore(i,p){
+ returnY=window.scrollY;current=i;pdfMode=true;zoom=1;
  $('results').hidden=true;$('shelf').hidden=false;
- let matches=active==='content'?[...(library.get(i)||[])]:[];
- $('matches').replaceChildren(new Option(matches.length?'Matched pages ('+matches.length+')':'All pages',''));
- for(let n of matches)$('matches').add(new Option('p. '+n+' · '+pages.get(i+'-'+n)[2].trim().slice(0,52),n));
- $('matches').disabled=!matches.length;showPage(p);$('view').scrollIntoView({block:'start'})
+ $('find').value=active==='content'?lastInput:'';
+ readerSearch(p,true);$('view').scrollIntoView({block:'start'})
 }
 function list(){
  closeReader();let box=$('results');box.replaceChildren();
@@ -169,16 +241,15 @@ function list(){
  prev.disabled=!index;next.disabled=start+10>=filtered.length;
  nav.append(prev,el('small',(start+1)+'–'+Math.min(start+10,filtered.length)+' of '+filtered.length),next);
  if(filtered.length>10)box.append(nav);
- for(let {i,p,s} of filtered.slice(start,start+10)){
+ for(let {i,hits} of filtered.slice(start,start+10)){
  let row=el('article',''),info=el('div',''),buttons=el('div',''),d=D[i];
  buttons.className='buttons';
  info.append(el('small','PDF '+String(i).padStart(2,'0')+' · '+bucket(i)+' · '+d.n+' pages · '+sizes[i]),el('h3',d.title));
- if(p){
- let t=pages.get(i+'-'+p)[2],a=t.indexOf(s),b=a+s.length,para=el('p','');
- para.append('p. '+p+' · '+(a>65?'…':'')+t.slice(Math.max(0,a-65),a),el('mark',s),t.slice(b,b+105)+(b+105<t.length?'…':''));info.append(para)
- }
- let open=action(p?'Read page '+p:'Read PDF',()=>readMore(i,p||historyPages.get(i)||1,s));
- let save=downloadPDF(i);save.setAttribute('aria-label','Download PDF — '+d.title);
+ if(hits){let badge=el('b',counts(hits));badge.className='total';info.append(badge)}
+ const visit=()=>readMore(i,historyPages.get(i)||hits?.[0].p||1);
+ let open=action(hits?'View matches':'Read PDF',visit);
+ row.onclick=e=>{if(!e.target.closest('button,a'))visit()};
+  let save=downloadPDF(i);save.setAttribute('aria-label','Download PDF — '+d.title);
  buttons.append(open,save);row.append(info,buttons);box.append(row)
  }
  if(filtered.length>10){let end=el('nav',''),back=action('Previous',()=>go(-1)),more=action('Next',()=>go(1));back.disabled=prev.disabled;more.disabled=next.disabled;end.append(back,more);box.append(end)}
@@ -195,7 +266,7 @@ function switchTab(id){
  $('panel').setAttribute('aria-labelledby',id);
  ({rows,tab,index,keys,historyPages}=groups[id]);
  const pagesMode=id==='content';
- $('status').textContent=pagesMode?rows.length+' matching pages in '+library.size+' PDFs · Category counts show pages':rows.length+' of 113 PDFs';
+ $('status').textContent=pagesMode?rows.length+' PDFs · '+counts(rows.flatMap(r=>r.hits)):rows.length+' of 113 PDFs';
  $('empty').textContent=pagesMode?(lastInput?'No matching pages. Try fewer words or reset the filters.':'Enter a search term to find text inside PDFs.'):'No matching titles. Try the Inside PDFs tab or reset the filters.';
  list()
 }
@@ -211,11 +282,11 @@ function search(){
  clearTimeout(timer);let raw=$('query').value.trim(),inside=!!norm(raw);
  const titles=[],content=[];
  let query=norm(raw.replace(/\.pdf$/i,'')).replace(/\bhand book\b/g,'handbook').replace(/\bcheck list\b/g,'checklist');
- let allowed=new Set();library.clear();rowMap.clear();
- keys=inside?(raw.match(/"[^"]+"|“[^”]+”|[^\s"“”]+/g)||[]).map(canonical).filter(Boolean):[];
+ let allowed=new Set();library.clear();
+ const scanQuery=parseSearch(raw);keys=scanQuery.terms;
  for(let [id,d] of Object.entries(D)){
  let i=+id;
- if(['kind','topic'].some(k=>$(k).value&&$(k).value!==d[k])||$('role').value&&!d.roles.includes($('role').value)||$('book').value&&$('book').value!=i)continue;
+ if(['kind'].some(k=>$(k).value&&$(k).value!==d[k])||$('role').value&&!d.roles.includes($('role').value)||$('book').value&&$('book').value!=i)continue;
  allowed.add(i);
  let title=norm(d.title),words=title.split(' '),parts=query.split(' ').filter(w=>w&&!['for','of','the','pdf'].includes(w));
  let ok=parts.every(w=>(Object.hasOwn(aliases,w)?words.includes(w)||aliases[w].split(' ').every(t=>words.some(v=>v.startsWith(t))):words.some(v=>v.startsWith(w)))||/^\d+$/.test(w)&&+w===i);
@@ -225,23 +296,24 @@ function search(){
  }
  if(inside&&keys.length){
  pageWords??=R.map(r=>' '+canonical(r[2])+' ');
- const phrase=keys.slice().sort((a,b)=>b.length-a.length)[0],re=new RegExp('(?:^|[^\\p{L}\\p{N}\\p{M}])('+phrase.split(' ').join('[^\\p{L}\\p{N}\\p{M}]+')+')(?![\\p{L}\\p{N}\\p{M}])','iu');
  R.forEach(([i,p,t],j)=>{
- if(!allowed.has(i)||!keys.every(k=>pageWords[j].includes(' '+k+' ')))return;
- let s=t.match(re)?.[1]||'',score=(pageWords[j].includes(' '+keys.join(' ')+' ')?5:0)+(/nirvachan sadan/i.test(t.slice(0,180))?2:0)-(/contents/i.test(t.slice(0,150))?5:0);
- content.push({i,p,s,score});rowMap.set(i+'-'+p,{s});if(!library.has(i))library.set(i,new Set());library.get(i).add(p)
- })
+ if(!allowed.has(i))return;
+ let h=scan(i,p,t,scanQuery,pageWords[j]);if(!h)return;
+ if(!library.has(i))library.set(i,{i,hits:[],score:0,total:0});
+ let group=library.get(i);group.hits.push(h);group.total+=h.spans.length;group.score=Math.max(group.score,h.score)
+ });
+ for(let group of library.values()){group.hits.sort((a,b)=>a.p-b.p);group.score+=group.total;content.push(group)}
  }
  const make=(items,terms)=>({rows:items.sort((a,b)=>b.score-a.score),keys:terms,index:0,tab:'All PDFs',historyPages:new Map()});
  groups={titles:make(titles,[]),content:make(content,keys)};
  const next=lastInput===raw&&active&&groups[active].rows.length?active:titles.length||!content.length?'titles':'content';
  lastInput=raw;active='';switchTab(next)
 }
-$('backDocs').onclick=()=>{closeReader();$('results').scrollIntoView()};
-for(let id of ['role','topic','kind','book'])$(id).onchange=search;
+$('backDocs').onclick=()=>{closeReader();window.scrollTo(0,returnY)};
+for(let id of ['role','kind','book'])$(id).onchange=search;
 $('query').oninput=()=>{clearTimeout(timer);timer=setTimeout(search,150)};
 $('run').onclick=search;$('query').onkeydown=e=>{if(e.key==='Enter')search()};
-$('reset').onclick=()=>{for(let id of ['role','topic','kind','book','query'])$(id).value='';active='';search()};
+$('reset').onclick=()=>{for(let id of ['role','kind','book','query'])$(id).value='';active='';search()};
 for(let t of ['Returning Officer','Presiding Officer','DEO','EVM','RPA'])$('quick').append(action(t,()=>{$('reset').onclick();$('query').value=t;search()}));
 search()
 
